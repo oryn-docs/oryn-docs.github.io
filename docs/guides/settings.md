@@ -6,25 +6,28 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 
 *View > Game Settings* lists them. Tick what players can change, and set what it is at first. The rest stays as it is there. This needs a [project](projects.md).
 
-![The Game Settings window](../img/game-settings.webp){ width="562" height="618" }
+![The Game Settings window](../img/game-settings.webp){ width="558" height="619" }
 
 | Setting | Name in scripts | |
 |---|---|---|
 | Full screen, Resolution | `fullscreen`, `resolution` | How the game starts is set in *View > Project* |
 | Vertical sync | `vsync` | Waits for the screen, so that pictures aren't torn |
 | Frame rate limit | `fps_limit` | Saves power and keeps laptops quiet |
+| Picture quality | `quality` | Low to very high; *Automatic* suits the graphics card. See [below](#picture-quality) |
+| Resolution scale | `render_scale` | Draws the scene smaller and enlarges it. Menus stay sharp |
+| HDR, HDR brightness | `hdr`, `hdr_brightness` | Only in projects with [HDR](#hdr-screens) |
 | Volume, and that of each group | `volume`, `volume:Music`… | Multiplies the [volumes of the scene](sound.md#volumes) |
 | Camera speed, Invert | `sensitivity`, `invert_x`, `invert_y` | For cameras that players turn |
 | Keys | | Players can change the [Input Mapping](../scripting/input.md) for themselves |
 
 !!! note
-    Full screen, resolution, vertical sync and frame rate only change something in the finished game and in `OrynPlayer`, not in the editor.
+    Full screen, resolution, vertical sync, frame rate, quality and HDR only change something in the finished game and in `OrynPlayer`, not in the editor.
 
 ## A menu for them
 
 *UI > Settings menu* in the Hierarchy adds a menu with everything that is ticked. It works without a script.
 
-![The settings menu](../img/settings-menu.webp){ width="990" height="592" }
+![The settings menu](../img/settings-menu.webp){ width="987" height="586" }
 
 It is made of ordinary [panels, sliders and buttons](menus.md). Change colours, texts and order as you like, or delete what you don't need. If you tick more settings later, add a slider, toggle or button by hand, and choose what it is for under *Setting* in the Inspector:
 
@@ -53,6 +56,29 @@ At the bottom of the window, type a name such as `difficulty`, and choose whethe
 ```
 
 `on_setting` is called in **every** script when the player changes something. All functions of `game.settings` are [in the reference](../scripting/api/game.md#settings).
+
+## Picture quality
+
+| | Low | Medium | High | Very high |
+|---|---|---|---|---|
+| Edges smoothed (MSAA) | 2x | 2x | 4x | 8x |
+| Resolution of the scene | 75 % | 100 % | 100 % | 100 % |
+| Shadows of the sun | 2 ranges, near | 3 ranges | 4 ranges | 4 ranges, sharpest |
+| Dark corners | – | yes | yes | finest |
+| Soft edges of smoke | – | yes | yes | yes |
+| Largest textures | 1024 | 2048 | 4096 | 4096 |
+
+A new player starts with *Automatic*, which goes by the memory of the graphics card. Under *Picture quality* in the Game Settings window, untick levels that your game shouldn't offer.
+
+To see your game as others do, choose a level under *View > Picture Quality*. It only changes the editor. *View > Performance* shows what it costs.
+
+## HDR screens
+
+HDR screens show fire, lamps and the sun much brighter than white paper. Tick *HDR screens* in *View > Project* if your game should use that.
+
+- It is only used where HDR is on in the Windows display settings. Everyone else sees the usual picture.
+- Players can turn it off, and change the brightness, if you tick these settings.
+- The editor always shows the usual picture. Try HDR in the finished game or with `OrynPlayer`.
 
 ## Where they are kept
 

@@ -9,7 +9,7 @@
 | [Characters that walk](navigation.md) | Enemies and others that find their way |
 | [Animation](animation.md) | Clips, states, and hands that reach for things |
 | [Sound](sound.md) | Effects, music, volumes |
-| [Light and particles](effects.md) | The sun, lamps, fire, smoke and sparks |
+| [Light and particles](effects.md) | The sun, lamps, the sky, glow, fire, smoke and sparks |
 | [Projects and builds](projects.md) | What belongs to a game, and how to give it to others |
 | [AI agents](agents.md) | Letting an agent work in your scene |
 | [Help with problems](problems.md) | When something doesn't work |

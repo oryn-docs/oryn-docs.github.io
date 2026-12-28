@@ -6,7 +6,7 @@
 |---|---|
 | **Hierarchy** (left) | Adds objects, and lists all objects of the scene. Drag one onto another to make it a child |
 | **Viewport** (middle) | The scene. Click an object to select it, drag the arrows to move it |
-| **Inspector** (right) | Everything about the selected object. *Environment* beside it has the sky, fog and gravity |
+| **Inspector** (right) | Everything about the selected object. *Environment* beside it has the sky, fog, glow and gravity |
 | **Assets** (below) | Models, textures, sounds and scripts of the project. Drag them into the scene, or onto an object. *View > Assets* shows it |
 | **Play, pause, stop** (above) | Tries the game out in the viewport. After stopping, the scene is as it was before |
 
@@ -36,7 +36,7 @@
 
 ## More windows
 
-![The View menu](../img/view-menu.webp){ width="288" height="484" }
+![The View menu](../img/view-menu.webp){ width="184" height="510" }
 
 - *Game Events* lists what happens in the running game, and what scripts `print`.
 - *Input Mapping* sets [which keys do what](../scripting/input.md).
