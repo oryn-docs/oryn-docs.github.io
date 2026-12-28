@@ -1,0 +1,46 @@
+# Menus and displays
+
+*UI* in the Hierarchy adds parts of a menu or display. They are drawn over the picture, in the editor as well as in the finished game.
+
+| Kind | |
+|---|---|
+| Panel | A background that arranges what is in it |
+| Text, Picture | Shows something |
+| Button, Slider, Toggle | Can be used with the mouse, the arrow keys and ++enter++, or a gamepad |
+| Bar | Shows a value, such as health |
+
+![A panel with four buttons is selected](../img/menu-editing.webp)
+
+## Where things are
+
+- *Place* has nine squares for the edge or corner that a part keeps to. *Offset* is the distance from there.
+- Sizes are in units: the screen is always **1080 units high**, so menus look the same on every screen.
+- A part beneath another in the Hierarchy lies within it. *Contents* of a panel arranges its children in a column or row.
+- Size 0 means: as large as its contents.
+
+You can also drag parts in the viewport. *View > Game UI* hides them while you work on the level.
+
+!!! note
+    While you play in the editor, the list of cameras is at the top centre and covers what is there. It isn't in the finished game.
+
+## Scripts
+
+```python
+label.ui.text = f"Score: {score}"
+health.ui.value = 75
+menu.ui.visible = False      # with everything in it
+```
+
+A click calls `on_click` in scripts on the button and on everything above it, so **one script on the panel** is enough for a whole menu. Sliders and toggles call `on_change`:
+
+```python
+def on_click(self, event):
+    if event.name == "Start":
+        game.load_scene("Level 1")
+
+def on_change(self, event):
+    if event.name == "Music":
+        game.set_volume("Music", event.entity.ui.value)
+```
+
+While something can be clicked, the mouse pointer is free and doesn't turn the view. A complete example is the [pause menu](../tutorial/5-pause-menu.md) of the tutorial.

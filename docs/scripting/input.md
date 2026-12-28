@@ -1,0 +1,24 @@
+# Input
+
+Scripts ask for **actions** such as *Jump* or *Fire*, not for keys. Which keys belong to an action is set in *View > Input Mapping*. So the same script works with a keyboard and a gamepad.
+
+![The Input Mapping window](../img/input-mapping.webp)
+
+*Move*, *Look*, *Jump*, *Sprint*, *Crouch* and *Walk* control the [player](../guides/players.md). To add your own, type a name under *New action*, then press *Add a key* and the key. The mapping belongs to the scene; *Use for all scenes of the project* makes it that of the whole game.
+
+```python title="torch.py"
+--8<-- "recipes/torch.py"
+```
+
+| | |
+|---|---|
+| `input.pressed("Fire")` | True only in the frame in which it goes down: shots, switches, menus |
+| `input.held("Fire")` | True for as long as it is down: accelerating, aiming |
+| `input.released("Fire")` | True only in the frame in which it is let go |
+| `input.value("Move")` | Two numbers from −1 to 1, to the right and forward, for sticks |
+| `input.motion("Look")` | How far the mouse has moved in this frame |
+
+You don't need any of this to make a character walk: the *Player* component does that by itself.
+
+!!! note
+    The name has to be the same as in the Input Mapping, including capitals.

@@ -1,0 +1,10 @@
+:root { --md-primary-fg-color: #1b1c20; --md-primary-bg-color: #fff; --md-accent-fg-color: #f5a33b;
+  --md-text-font: "Segoe UI", system-ui, sans-serif; --md-code-font: Consolas, ui-monospace, monospace; }
+[data-md-color-scheme="default"] { --md-typeset-a-color: #a85d00; --md-accent-fg-color: #c46f00; }
+[data-md-color-scheme="slate"] { --md-hue: 230; --md-typeset-a-color: #f5a33b; --md-default-bg-color: #16171a; --md-code-bg-color: #1f2126; }
+.md-typeset img { border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset figure { max-width: 100%; }
+.md-typeset figcaption { font-style: normal; font-size: .72rem; max-width: 36rem; }
+.api-kind { font-size: .7em; opacity: .7; }
+.md-typeset .md-button { color: var(--md-default-fg-color); border-color: var(--md-accent-fg-color); }
+.md-typeset .md-button--primary, .md-typeset .md-button:hover { color: #16171a; background-color: #f5a33b; border-color: #f5a33b; }

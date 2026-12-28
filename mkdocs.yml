@@ -1,0 +1,103 @@
+site_name: Oryn
+site_url: https://oryn-docs.github.io/
+site_description: How to make games with the Oryn engine, step by step, and everything that scripts can use.
+repo_url: https://github.com/AnthonyH26/Oryn
+repo_name: AnthonyH26/Oryn
+edit_uri: ""
+copyright: The engine's source code is on GitHub
+
+theme:
+  name: material
+  icon:
+    logo: material/cube-outline
+  favicon: img/favicon.svg
+  font: false
+  palette:
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-sunny, name: Light colours }
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle: { icon: material/weather-night, name: Dark colours }
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - content.code.copy
+    - content.code.annotate
+    - search.suggest
+    - search.highlight
+    - toc.follow
+
+extra_css: [css/oryn.css]
+hooks: [tools/api_pages.py]
+plugins: [search]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight: { anchor_linenums: true }
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.tabbed: { alternate_style: true }
+  - pymdownx.snippets: { base_path: [examples], check_paths: true }
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+validation: { omitted_files: warn, unrecognized_links: warn, anchors: warn }
+
+nav:
+  - Home: index.md
+  - Get started:
+      - start/index.md
+      - The editor: start/editor.md
+      - Objects and components: start/objects.md
+  - Tutorial:
+      - tutorial/index.md
+      - 1. A new project: tutorial/1-project.md
+      - 2. Your first script: tutorial/2-first-script.md
+      - 3. Score and door: tutorial/3-score-and-door.md
+      - 4. A guard: tutorial/4-guard.md
+      - 5. A pause menu: tutorial/5-pause-menu.md
+      - 6. Building the game: tutorial/6-build.md
+  - Scripting:
+      - scripting/index.md
+      - Values in the Inspector: scripting/properties.md
+      - When functions are called: scripting/events.md
+      - Moving and physics: scripting/movement.md
+      - Creating, finding, timers: scripting/world.md
+      - Input: scripting/input.md
+      - Levels and saved games: scripting/saving.md
+      - Finding mistakes: scripting/debugging.md
+      - Recipes: scripting/recipes.md
+      - Reference:
+          - scripting/api/index.md
+          - Script: scripting/api/script.md
+          - Entity: scripting/api/entity.md
+          - game: scripting/api/game.md
+          - input: scripting/api/input.md
+          - Vec3: scripting/api/vec3.md
+          - Events and hits: scripting/api/events.md
+          - Components: scripting/api/components.md
+  - Guides:
+      - guides/index.md
+      - Players and cameras: guides/players.md
+      - Physics and joints: guides/physics.md
+      - Menus and displays: guides/menus.md
+      - Characters that walk: guides/navigation.md
+      - Animation: guides/animation.md
+      - Sound: guides/sound.md
+      - Light and particles: guides/effects.md
+      - Projects and builds: guides/projects.md
+      - AI agents: guides/agents.md
+      - Help with problems: guides/problems.md

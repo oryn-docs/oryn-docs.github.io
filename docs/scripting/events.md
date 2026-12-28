@@ -1,0 +1,57 @@
+# When functions are called
+
+Give your class any of these functions, and the engine calls them. None is required.
+
+| Function | Called |
+|---|---|
+| `start(self)` | At the start of the game, or when the object is created. All other scripts exist already |
+| `update(self, dt)` | In every frame, before things move. `dt` is the time since the last frame in seconds |
+| `on_collision(self, event)` | Something hits the object: `event.other`, `event.speed`, `event.point` |
+| `on_collision_end(self, event)` | They no longer touch |
+| `on_trigger_enter(self, event)` | Something comes into its trigger area, or it goes into one |
+| `on_trigger_exit(self, event)` | … and leaves it |
+| `on_click(self, event)` | A button was clicked, on this object or beneath it |
+| `on_change(self, event)` | A slider or toggle was moved: `event.entity.ui.value` |
+| `on_animation(self, event)` | The animation reached an event, such as a step: `event.text` |
+| `on_sound_end(self, event)` | Its sound has ended |
+| `on_arrive(self, event)` | Its navigator is there, or `event.text == "unreachable"` |
+| `on_joint_break(self, event)` | Its joint broke |
+| `on_load(self)` | A [saved game](saving.md) was loaded; instead of `start` |
+| `on_destroy(self)` | It has just been removed. Not when the game stops |
+
+`event` is explained [in the reference](api/events.md).
+
+## The order in a frame
+
+1. Input is read
+2. Timers of `game.after` and `game.every`
+3. `update` of all scripts
+4. Physics: things move and collide
+5. The events of this frame: `on_collision`, `on_trigger_enter`…
+6. Cameras, then the picture
+
+## Listening to other objects
+
+The functions above are for the script's own object. `game.on` listens to any other, or to all:
+
+```python
+def start(self):
+    self.crashes = game.on("collisionBegin", self.crashed)        # all collisions
+    game.on("triggerEnter", self.reached, self.finish)            # only those of one object
+
+def crashed(self, event):
+    if event.speed > 10:
+        print("What a crash!")
+        game.off(self.crashes)  # that was enough
+```
+
+`game.off` ends it. It also ends by itself when the object is destroyed that you listen to, or the one that the script belongs to.
+[All types of events](api/events.md#types-of-events)
+
+## Talking to each other
+
+To call a function of another script, get it from its object by the name of its class:
+
+```python
+self.door.get_script("Door").open()
+```
