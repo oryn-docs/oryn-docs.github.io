@@ -36,11 +36,13 @@
 
 ## More windows
 
-![The View menu](../img/view-menu.webp){ width="288" height="436" }
+![The View menu](../img/view-menu.webp){ width="288" height="484" }
 
 - *Game Events* lists what happens in the running game, and what scripts `print`.
 - *Input Mapping* sets [which keys do what](../scripting/input.md).
 - *Animation*, *Sound Mixer*, *Collision Layers* and *Saved Games* belong to their [guides](../guides/index.md).
+- *Game Settings* decides [what players can change](../guides/settings.md).
+- *Collision Shapes* shows [what bodies really collide as](../guides/physics.md#shapes).
 - *Walkable Ground* shows where [characters can walk by themselves](../guides/navigation.md).
 - *Performance* shows where the time of each frame goes.
 

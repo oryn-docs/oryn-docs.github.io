@@ -20,6 +20,7 @@ Keep everything that the game uses inside of the project folder. Files outside w
 | Where a finished game keeps its files | |
 |---|---|
 | Saved games | `%LOCALAPPDATA%\<name>\saves` |
+| [Settings of the player](settings.md) | `%LOCALAPPDATA%\<name>\settings.json` |
 | Errors | `%LOCALAPPDATA%\<name>\errors.txt` |
 
 Licences of the libraries are in `licences.txt` beside the game. Leave that file there when you give it to others.

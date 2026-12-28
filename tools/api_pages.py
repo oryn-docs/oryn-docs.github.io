@@ -11,7 +11,7 @@ PAGES = {
     "script": ("Script", ["Script"], "The base class of all scripts. The engine calls these functions if your class has them; "
                "see [when functions are called](../events.md)."),
     "entity": ("Entity", ["Entity"], "An object in the world. `self.entity` is the one that a script belongs to."),
-    "game": ("game", ["Game", "SavedGame"], "The running game: `from oryn import game`."),
+    "game": ("game", ["Game", "Settings", "SavedGame"], "The running game: `from oryn import game`."),
     "input": ("input", ["Input"], "What the player does: `from oryn import input`. See [input](../input.md)."),
     "vec3": ("Vec3", ["Vec3"], "Positions, directions and colours."),
     "events": ("Events and hits", ["Event", "Hit"], "What event functions and `game.raycast()` tell you."),
@@ -96,7 +96,7 @@ def class_body(source, name, level):
             if "property" in d:
                 text = " ".join(filter(None, [" ".join((ast.get_docstring(node) or "").split()), setter_docs.get(node.name) or ""]))
                 table.append((node.name, short(node.returns), text + ("" if node.name in settable else " *Read only.*")))
-            elif node.name in SPECIAL:
+            elif node.name in SPECIAL and name != "Settings":  # explained at the top of the class
                 operators.append(f"`{SPECIAL[node.name]}`")
             elif not node.name.startswith("__"):
                 functions.append(node)

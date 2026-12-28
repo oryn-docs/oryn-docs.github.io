@@ -18,6 +18,8 @@ Scripts ask for **actions** such as *Jump* or *Fire*, not for keys. Which keys b
 | `input.value("Move")` | Two numbers from −1 to 1, to the right and forward, for sticks |
 | `input.motion("Look")` | How far the mouse has moved in this frame |
 
+Players can change the keys for themselves if you [allow it](../guides/settings.md). Your scripts don't notice: they ask for actions.
+
 You don't need any of this to make a character walk: the *Player* component does that by itself.
 
 !!! note

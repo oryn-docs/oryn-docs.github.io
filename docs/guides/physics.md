@@ -1,6 +1,6 @@
 # Physics and joints
 
-Add *Physics* to let an object take part in collisions. It has the shape of its mesh; without a mesh, it is an invisible box of its scale.
+Add *Physics* to let an object take part in collisions. It has the shape of its mesh, or [a simpler one](#shapes); without a mesh, it is an invisible box of its scale.
 
 | Body | |
 |---|---|
@@ -9,6 +9,24 @@ Add *Physics* to let an object take part in collisions. It has the shape of its 
 | **Trigger** | An area that stops nothing and reports [what enters and leaves](../scripting/events.md) |
 
 Bodies beneath a dynamic one in the hierarchy become a part of it, so a table can be made of five boxes. Gravity is under *Environment*.
+
+## Shapes
+
+*Shape* under *Physics* can replace the shape of the mesh by a **box, sphere, capsule, cylinder** or **hull** (as if wrapped in foil). Simple shapes are faster, and often better: a tree is only in the way with its trunk, and a barrel in the shape of a capsule doesn't get caught on edges. *Size* and *Place* are parts of the object's size, so 1 is as large as the object.
+
+*View > Collision Shapes* shows what everything really collides as, also while you play:
+
+![Collision shapes: green walls, an orange door and barrel, yellow gems, and blue figures](../img/collision.webp){ width="990" height="592" }
+
+Green is static, orange dynamic, yellow a trigger and blue a player. What is behind something else is faint.
+
+## Bodies that can't tip over
+
+*Can't move* and *Can't turn* keep a dynamic body from moving or turning along some axes of the world. Without turning around X and Z, a crate can be pushed and spun, but never falls on its side. Without moving along Z, everything stays in one plane, as in a game seen from the side.
+
+```python
+self.entity.rigid_body.lock_turn = "xz"
+```
 
 ## Collision layers
 

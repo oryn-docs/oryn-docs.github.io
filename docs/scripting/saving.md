@@ -30,6 +30,8 @@ That saves **everything about the running game**: objects, movements, animations
 - **Timers and listeners** are saved if they call a method, such as `game.after(3, self.explode)`, but not with a `lambda`.
 - After loading, `on_load` is called instead of `start`.
 
+Volumes, keys and other [settings of the player](../guides/settings.md) are not part of a saved game.
+
 ### While making a game
 
 *View > Saved Games* saves and loads by hand. Save right before a difficult place, and try it again and again without walking there.

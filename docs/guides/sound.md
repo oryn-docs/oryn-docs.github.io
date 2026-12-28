@@ -12,11 +12,13 @@ From the start of the game, when something hits the object (louder if harder), w
 
 ## Volumes
 
-*View > Sound Mixer* has the volumes of everything and of groups: *Music*, *Effects*, *Speech*, or your own. That makes the sliders of a settings menu easy:
+*View > Sound Mixer* has the volumes of everything and of groups: *Music*, *Effects*, *Speech*, or your own. Scripts can change and fade them:
 
 ```python
 game.set_volume("Music", 0.3, fade=2)
 ```
+
+What the player wants comes on top of that. There are [settings](settings.md) for it, with sliders that work without a script.
 
 ## Scripts
 

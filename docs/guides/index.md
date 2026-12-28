@@ -3,8 +3,9 @@
 | | |
 |---|---|
 | [Players and cameras](players.md) | A character to control, first and third person, cutscenes |
-| [Physics and joints](physics.md) | Bodies, triggers, collision layers, doors and chains |
+| [Physics and joints](physics.md) | Bodies and their shapes, triggers, collision layers, doors and chains |
 | [Menus and displays](menus.md) | Texts, buttons, sliders and bars |
+| [Game settings](settings.md) | What players can change, and a menu for it |
 | [Characters that walk](navigation.md) | Enemies and others that find their way |
 | [Animation](animation.md) | Clips, states, and hands that reach for things |
 | [Sound](sound.md) | Effects, music, volumes |

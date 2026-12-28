@@ -34,4 +34,8 @@ Add a new script `pause_menu` to the panel, not to the buttons:
 !!! tip
     Turn off *Visible* for the panel in the Inspector, so that it isn't in your way in the editor. The script shows it when it is needed.
 
+## If you like: settings
+
+*UI > Settings menu* in the Hierarchy adds a second menu, in which players change volumes, full screen and keys. It works by itself. To open it, add a button `Settings` to the pause menu, and give that button the short script from [game settings](../guides/settings.md#a-menu-for-them).
+
 [Next: building the game](6-build.md){ .md-button .md-button--primary }

@@ -43,4 +43,6 @@ def on_change(self, event):
         game.set_volume("Music", event.entity.ui.value)
 ```
 
+Volumes, full screen and keys don't need a script: see the ready-made menu in [game settings](settings.md#a-menu-for-them).
+
 While something can be clicked, the mouse pointer is free and doesn't turn the view. A complete example is the [pause menu](../tutorial/5-pause-menu.md) of the tutorial.
