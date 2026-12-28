@@ -4,7 +4,7 @@
 
 Choose *File > New Project*, name it `Gem Hunt`, pick a folder and press *Create*. The project opens with a scene that can be played at once: a floor, a sun, a character and a camera.
 
-![A new project: a character on a grey floor](../img/new-project.webp)
+![A new project: a character on a grey floor](../img/new-project.webp){ width="1600" height="664" }
 
 Press ++ctrl+p++ and click into the picture. ++w++ ++a++ ++s++ ++d++ move, the mouse looks around, ++space++ jumps and ++shift++ runs. ++esc++ frees the mouse, and ++ctrl+p++ stops the game.
 

@@ -14,7 +14,7 @@ enemy.stop()
 
 *View > Walkable Ground* shows it in blue. The ground is the floor and everything with a *Static* body. Under *Environment > Walkable Ground*, set the size of your characters and how steep and high they can climb.
 
-![Walkable ground in blue](../img/walkable.webp)
+![Walkable ground in blue](../img/walkable.webp){ width="990" height="592" }
 
 When a static object moves, such as a door, the ground around it is worked out again while the game runs.
 

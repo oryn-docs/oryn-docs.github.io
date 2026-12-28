@@ -4,7 +4,7 @@
 
 A mistake stops only the script that made it; the game goes on. The message is shown in the status bar, in the Inspector and in *View > Game Events*, with the file, the line and the function:
 
-![A script with an error: hunt.py, line 31, in show: 'Hunt' object has no attribute 'score'](../img/script-error.webp)
+![A script with an error: hunt.py, line 31, in show: 'Hunt' object has no attribute 'score'](../img/script-error.webp){ width="340" height="596" }
 
 Correct it and save the file: the script starts to run again, also while playing.
 

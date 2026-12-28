@@ -11,7 +11,7 @@ Values that you assign directly in the class can be set for each object in the I
 - The editor reads the values without running the file.
 - Only differences are stored: if you change a default in the script, all objects that haven't set their own value get the new one. The arrow beside a value brings back the default.
 
-![Values of a script in the Inspector](../img/script-values.webp)
+![Values of a script in the Inspector](../img/script-values.webp){ width="340" height="596" }
 
 ## Pointing to other objects
 

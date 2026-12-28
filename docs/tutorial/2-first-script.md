@@ -8,15 +8,13 @@ Add a *Sphere* and set it up in the Inspector:
 - *Material*: a bright colour, a low *Roughness*, and some *Glow*
 - *Physics*: *Body* **Trigger**. A trigger doesn't stop anything; it reports what comes in
 
-![The gem is selected; the Inspector shows its values](../img/first-gem.webp)
+![The gem is selected; the Inspector shows its values](../img/first-gem.webp){ width="1080" height="816" }
 
 ## Write the script
 
 With the gem selected, choose *Add component > Scripts*, then *New script…*. Type `gem` and press *Create*.
 
-<figure markdown>
-![New script asks for a name](../img/new-script.webp){ width=360 }
-</figure>
+![New script asks for a name](../img/new-script.webp){ width="340" height="368" }
 
 The file `assets/scripts/gem.py` opens in the program that you use for such files. Replace what is in it:
 
@@ -41,7 +39,7 @@ Now keep the game running, change `90.0` to `400.0` in the script and save. The 
 
 *View > Game Events* shows what happened, with everything that scripts `print`.
 
-![Game Events lists: Player 1 enters Gem 1, Gem 1 was destroyed, Plays chime.wav](../img/game-events.webp)
+![Game Events lists: Player 1 enters Gem 1, Gem 1 was destroyed, Plays chime.wav](../img/game-events.webp){ width="634" height="460" }
 
 ## More gems
 

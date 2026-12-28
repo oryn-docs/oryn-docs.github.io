@@ -9,7 +9,7 @@
 | Button, Slider, Toggle | Can be used with the mouse, the arrow keys and ++enter++, or a gamepad |
 | Bar | Shows a value, such as health |
 
-![A panel with four buttons is selected](../img/menu-editing.webp)
+![A panel with four buttons is selected](../img/menu-editing.webp){ width="1600" height="900" }
 
 ## Where things are
 

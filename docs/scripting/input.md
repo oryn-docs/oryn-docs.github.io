@@ -2,7 +2,7 @@
 
 Scripts ask for **actions** such as *Jump* or *Fire*, not for keys. Which keys belong to an action is set in *View > Input Mapping*. So the same script works with a keyboard and a gamepad.
 
-![The Input Mapping window](../img/input-mapping.webp)
+![The Input Mapping window](../img/input-mapping.webp){ width="456" height="512" }
 
 *Move*, *Look*, *Jump*, *Sprint*, *Crouch* and *Walk* control the [player](../guides/players.md). To add your own, type a name under *New action*, then press *Add a key* and the key. The mapping belongs to the scene; *Use for all scenes of the project* makes it that of the whole game.
 

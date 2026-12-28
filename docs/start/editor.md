@@ -1,6 +1,6 @@
 # The editor
 
-![The editor with a level](../img/level.webp)
+![The editor with a level](../img/level.webp){ width="1600" height="900" }
 
 | Part | What it is for |
 |---|---|
@@ -36,9 +36,7 @@
 
 ## More windows
 
-<figure markdown>
-![The View menu](../img/view-menu.webp){ width=420 }
-</figure>
+![The View menu](../img/view-menu.webp){ width="288" height="436" }
 
 - *Game Events* lists what happens in the running game, and what scripts `print`.
 - *Input Mapping* sets [which keys do what](../scripting/input.md).
@@ -49,4 +47,7 @@
 ## If the editor crashes
 
 Unsaved changes are kept every few seconds. At the next start, the editor offers to recover them; the file of your scene stays as it is until you save.
+
+![The editor offers to recover unsaved changes](../img/recover.webp){ width="456" height="212" }
+
 *View > Error Log* shows what went wrong.

@@ -2,7 +2,10 @@
   --md-text-font: "Segoe UI", system-ui, sans-serif; --md-code-font: Consolas, ui-monospace, monospace; }
 [data-md-color-scheme="default"] { --md-typeset-a-color: #a85d00; --md-accent-fg-color: #c46f00; }
 [data-md-color-scheme="slate"] { --md-hue: 230; --md-typeset-a-color: #f5a33b; --md-default-bg-color: #16171a; --md-code-bg-color: #1f2126; }
-.md-typeset img { border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }
+.md-grid { max-width: 82rem; }
+.md-typeset p, .md-typeset ul, .md-typeset ol, .md-typeset .admonition { max-width: 46rem; }
+.md-typeset p:has(img) { max-width: none; }
+.md-typeset img { height: auto; border-radius: 6px; border: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset figure { max-width: 100%; }
 .md-typeset figcaption { font-style: normal; font-size: .72rem; max-width: 36rem; }
 .api-kind { font-size: .7em; opacity: .7; }

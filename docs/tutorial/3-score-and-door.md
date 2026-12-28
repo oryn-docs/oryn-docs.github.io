@@ -33,7 +33,7 @@ Add another *Empty*, name it `Game`, and give it a new script `hunt`:
 
 Save it, then look at the Inspector: `display`, `door` and `finish` have become lists of the objects in the scene. Choose *Score*, *Door* and *Finish*.
 
-![The Inspector shows the values Goal, Display, Door and Finish of hunt.py](../img/script-values.webp)
+![The Inspector shows the values Goal, Display, Door and Finish of hunt.py](../img/script-values.webp){ width="340" height="596" }
 
 Two new things:
 
@@ -52,6 +52,6 @@ Now the gems can tell `Hunt` that they were collected. Change `gem.py`:
 
 Play: the score counts up, and with the fifth gem the door slides open.
 
-![All five gems are collected, and the door is open](../img/door-open.webp)
+![All five gems are collected, and the door is open](../img/door-open.webp){ width="987" height="587" }
 
 [Next: a guard](4-guard.md){ .md-button .md-button--primary }

@@ -10,7 +10,7 @@ Keep everything that the game uses inside of the project folder. Files outside w
 
 *File > Build Game* puts it into `build/<name>`.
 
-![The Project window](../img/project.webp)
+![The Project window](../img/project.webp){ width="475" height="555" }
 
 - **In it are** all ticked scenes and the models, textures, sounds and scripts that they use.
 - **Files that scripts name** come along, such as `"../sounds/chime.wav"`. If a script puts a name together from parts, the build can't know it: add the folder under *Also in the game*.

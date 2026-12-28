@@ -35,7 +35,9 @@ theme:
 
 extra_css: [css/oryn.css]
 hooks: [tools/api_pages.py]
-plugins: [search]
+plugins:
+  - search
+  - glightbox  # a click shows a picture in full size
 
 markdown_extensions:
   - admonition

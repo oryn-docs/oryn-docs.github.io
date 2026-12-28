@@ -2,7 +2,7 @@
 
 You will make a small, complete game: collect five gems in a walled yard while a guard looks for you. When you have them all, a door opens to the way out.
 
-![The finished game: the player runs through the open door](../img/finished.webp)
+![The finished game: the player runs through the open door](../img/finished.webp){ width="987" height="587" }
 
 | Step | What you learn |
 |---|---|

@@ -8,7 +8,7 @@
 
 *View > Walkable Ground* shows in blue where it can go. The engine works this out from the floor and all static objects, so the walls are left out.
 
-![The walkable ground is shown in blue, with gaps around the walls](../img/walkable.webp)
+![The walkable ground is shown in blue, with gaps around the walls](../img/walkable.webp){ width="990" height="592" }
 
 ## Its behaviour
 

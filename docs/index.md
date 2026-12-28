@@ -10,7 +10,7 @@ program that runs on its own. AI agents can work in the same scene as you, if yo
 [Make your first game](tutorial/index.md){ .md-button .md-button--primary }
 [Script reference](scripting/api/index.md){ .md-button }
 
-![The Oryn editor with the level of the tutorial: a walled yard with gems, a guard and a door](img/level.webp)
+![The Oryn editor with the level of the tutorial: a walled yard with gems, a guard and a door](img/level.webp){ width="1600" height="900" }
 
 ```python
 from oryn import Script
