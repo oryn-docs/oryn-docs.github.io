@@ -10,11 +10,12 @@ description: Creating, finding and removing objects, calling other scripts, and 
 ball = game.spawn("Sphere", (0, 5, 0), scale=0.5, material={"color": (1, 0, 0)})
 lamp = game.spawn(name="Lamp", position=(0, 3, 0), light={"color": (1, 0.8, 0.5), "intensity": 8})
 copy = game.clone(self.entity)  # with its children, at the same place
+enemy = game.place("../prefabs/Guard.prefab", (4, 0, -8))  # a prefab
 ```
 
 `spawn` takes [components](api/components.md) by their names, each with the values that differ from the defaults. With a shape, the object is a dynamic body unless you give another `rigid_body`, or `None` for no physics.
 
-To make many of something that you have set up in the editor, `clone` one of it.
+To make many of something that you have set up in the editor, `clone` one of it, or save it as a [prefab](../guides/building.md#prefabs) and `place` that. Its path is relative to the script. `place` returns the new object, with everything beneath it; later changes of the file don't reach it.
 
 ## Changing components
 

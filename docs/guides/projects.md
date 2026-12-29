@@ -25,4 +25,6 @@ Keep everything that the game uses inside of the project folder. Files outside w
 
 For a multiplayer game with dedicated servers, *Build server* makes the server as a [program of its own](multiplayer.md#a-dedicated-server).
 
+From a terminal, `VulkanEngine.exe --build "My Game.oryn"` does the same [without opening the editor](testing.md#without-the-editor).
+
 Licences of the libraries are in `licences.txt` beside the game. Leave that file there when you give it to others.

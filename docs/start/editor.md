@@ -34,14 +34,19 @@ description: The panels, moving through the scene, and the most important keys.
 | ++l++ | Along the axes of the world or of the object |
 | Hold ++ctrl++ while dragging | Snap to steps |
 | ++ctrl+d++ / ++del++ | Duplicate / delete, with everything beneath it |
+| ++end++ | Let the object down onto what is below it |
 | ++ctrl+z++ / ++ctrl+y++ | Undo / redo, up to 100 steps |
 | ++ctrl+s++ | Save the scene |
 | ++ctrl+p++ | Play or stop |
 
+*Edit > Duplicate Many* makes rows and grids. Right-click an object in the hierarchy to **lock** it, so that it isn't moved by accident, or to make a [prefab](../guides/building.md#prefabs) of it.
+
 ## More windows
 
-![The View menu](../img/view-menu.webp){ width="184" height="526" }
+![The View menu](../img/view-menu.webp){ width="184" height="583" }
 
+- *Check Scene* finds [mistakes that are easy to overlook](../guides/building.md#checking-the-scene).
+- *Game Tests* [plays the game by itself](../guides/testing.md) and says what doesn't work.
 - *Game Events* lists what happens in the running game, and what scripts `print`.
 - *Input Mapping* sets [which keys do what](../scripting/input.md).
 - *Animation*, *Sound Mixer*, *Collision Layers* and *Saved Games* belong to their [guides](../guides/index.md).
