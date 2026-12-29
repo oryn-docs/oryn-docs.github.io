@@ -31,4 +31,4 @@ That is a complete script. `speed` can be set for each object in the editor, and
 | [Get started](start/index.md) | Build the engine and find your way around the editor |
 | [Tutorial](tutorial/index.md) | A small game from an empty project to a finished program, in six steps |
 | [Scripting](scripting/index.md) | How scripts work, with [recipes](scripting/recipes.md) to copy |
-| [Guides](guides/index.md) | Players, physics, menus, animation, sound, builds and agents |
+| [Guides](guides/index.md) | Landscapes, players, physics, menus, animation, sound, builds and agents |
