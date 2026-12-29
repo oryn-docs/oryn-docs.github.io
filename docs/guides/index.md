@@ -7,6 +7,7 @@ description: What all the guides are about.
 | | |
 |---|---|
 | [Building levels](building.md) | Stairs, walls, prefabs, and finding mistakes |
+| [Materials](materials.md) | Colours, textures, and sharing one material between many objects |
 | [Landscapes](terrain.md) | Hills, materials, grass and trees |
 | [Large worlds](large-worlds.md) | Loading only what is near |
 | [Players and cameras](players.md) | A character to control, first and third person, cutscenes |
