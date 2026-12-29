@@ -12,7 +12,8 @@ A town with thousands of objects doesn't have to be in memory all at once. Put i
 
 1. **Square** is the size of each piece. 100 m is a good start.
 2. **Loaded within** is how near somebody has to be: the camera, or a player.
-3. **Split** makes the areas. ++ctrl+z++ takes it back.
+3. **Large things** get areas of their own that are **seen up to** a greater distance. From afar, a town then has its houses, but not yet the chairs in them.
+4. **Split** makes the areas. ++ctrl+z++ takes it back.
 
 In the hierarchy, each area is an object with its things beneath it. Players, cameras, the sun, terrains, menus and shared objects stay as they are.
 
@@ -24,11 +25,12 @@ You can make areas yourself, too: *Add component > Area* on any object, then dra
 ## What happens in the game
 
 - Files are read in the background, so the picture doesn't stop. Whoever is suddenly right there, such as after teleporting, gets the area at once.
-- Things come back where they were. Moving ones begin at rest.
+- Things come back where they were. Moving ones go on at the same speed.
 - Scripts in an area pause while it is away. Afterwards they go on, with the same values.
 - An area in which a player is always stays. So does one with a ball or a walking character that is still near.
 - In a [multiplayer game](multiplayer.md), areas with shared objects are always there.
 - [Saved games](../scripting/saving.md) contain everything, near or far.
+- Textures of things that are far away are kept in a smaller size, without anything to set.
 
 What is loaded appears all at once. Choose a distance at which it is hidden behind something, or set *Environment > Fog* so that it comes out of the mist.
 
