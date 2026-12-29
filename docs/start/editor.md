@@ -1,3 +1,7 @@
+---
+description: The panels, moving through the scene, and the most important keys.
+---
+
 # The editor
 
 ![The editor with a level](../img/level.webp){ width="1600" height="900" }

@@ -1,3 +1,7 @@
+---
+description: All functions that the engine calls, such as start, update and on_collision, and what they get.
+---
+
 # When functions are called
 
 Give your class any of these functions, and the engine calls them. None is required.

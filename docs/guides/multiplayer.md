@@ -1,3 +1,7 @@
+---
+description: Hosting, joining, shared objects, messages between scripts, and dedicated servers.
+---
+
 # Playing together
 
 Up to 16 players can meet in one game.

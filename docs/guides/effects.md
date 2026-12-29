@@ -1,3 +1,7 @@
+---
+description: Lights, the sky, glow, fire, smoke and sparks.
+---
+
 # Light and particles
 
 ## Light

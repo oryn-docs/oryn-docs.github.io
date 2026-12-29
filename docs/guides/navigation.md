@@ -1,3 +1,7 @@
+---
+description: Characters that find their way by themselves.
+---
+
 # Characters that walk
 
 A *Navigator* finds its way by itself: around walls, up stairs, and past other characters. Add it to a model that can walk, and its animations are set up as well.

@@ -1,3 +1,7 @@
+---
+description: How scripts work, how to make one, and the rules to remember.
+---
+
 # Scripting
 
 Games are written in **Python**. You don't have to install it; the engine brings Python 3.14 along.

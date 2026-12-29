@@ -8,6 +8,7 @@ copyright: The engine's source code is on GitHub
 
 theme:
   name: material
+  custom_dir: overrides
   icon:
     logo: material/cube-outline
   favicon: img/favicon.svg
@@ -34,7 +35,7 @@ theme:
     - toc.follow
 
 extra_css: [css/oryn.css]
-hooks: [tools/api_pages.py]
+hooks: [tools/api_pages.py, tools/agent_files.py]
 plugins:
   - search
   - glightbox  # a click shows a picture in full size

@@ -128,7 +128,7 @@ def pages():
             kinds = re.findall(r"'(\w+)'", source.types["EventType"])
             out += ["## Types of events", "", "For `game.on()`:", "", ", ".join(f"`{k}`" for k in kinds), ""]
         result[file] = "\n".join(out)
-    out = ["# Components", "", prose(ast.get_docstring(source.classes["Component"])), "",
+    out = ["---", "description: Everything that an entity can have, such as Light, RigidBody and Sound, with all values.", "---", "", "# Components", "", prose(ast.get_docstring(source.classes["Component"])), "",
            "Each entity has them by these names, or `None`. `set()` changes several values at once, and `to_dict()` returns all of them.", "",
            "```python", 'entity.light = {"color": (1, 0.5, 0), "intensity": 20}  # add or replace', "entity.light.intensity = 5                               # change",
            "entity.light = None                                      # remove", "```", ""]

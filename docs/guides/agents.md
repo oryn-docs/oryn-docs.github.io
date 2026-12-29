@@ -28,6 +28,19 @@ claude mcp add --transport http vulkan-engine http://127.0.0.1:8765/mcp
 
 Only programs on your own computer can connect, and web pages can't. But there is no password: while it is on, any program that you run could use it. Agents can't discard unsaved changes or replace other files without saying so explicitly.
 
+## This documentation for agents
+
+Agents read these pages best as plain text. Give yours one of these addresses, or put it in the instructions of your project, such as `CLAUDE.md` or `AGENTS.md`:
+
+| | |
+|---|---|
+| <https://oryn-docs.github.io/llms.txt> | What there is, with links to all pages as Markdown |
+| <https://oryn-docs.github.io/scripting/llms-full.txt> | Everything about scripts in one file, with the whole API |
+| <https://oryn-docs.github.io/scripting/oryn.pyi.txt> | Only the API |
+| <https://oryn-docs.github.io/llms-full.txt> | All pages in one file |
+
+An agent that is connected to the editor doesn't need them for scripts: `get_script_api` tells it the same about the version that you use.
+
 ## Good to know
 
 - *Activity* shows what the agent has done.

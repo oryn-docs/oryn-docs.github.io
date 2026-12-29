@@ -1,3 +1,7 @@
+---
+description: A character that walks by itself and catches the player.
+---
+
 # 4. A guard
 
 ## The character

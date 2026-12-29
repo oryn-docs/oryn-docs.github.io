@@ -1,3 +1,7 @@
+---
+description: Creating, finding and removing objects, calling other scripts, and timers.
+---
+
 # Creating, finding, timers
 
 ## Creating objects

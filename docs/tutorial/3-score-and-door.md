@@ -1,3 +1,7 @@
+---
+description: Counting gems, a text on the screen, and a door that opens.
+---
+
 # 3. Score and door
 
 The gems disappear, but nobody counts them. For the rules of the game, there will be one object that knows everything.

@@ -1,3 +1,7 @@
+---
+description: Printing, error messages, and trying out changes while the game runs.
+---
+
 # Finding mistakes
 
 ## Errors

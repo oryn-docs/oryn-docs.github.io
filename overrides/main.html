@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {% if page and page.file %}<link rel="alternate" type="text/markdown" href="{{ config.site_url }}{{ page.file.dest_uri | replace('.html', '.md') }}">{% endif %}
+  <link rel="describedby" type="text/plain" href="{{ config.site_url }}llms.txt">
+{% endblock %}

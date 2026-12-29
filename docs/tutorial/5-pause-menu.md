@@ -1,3 +1,7 @@
+---
+description: Buttons, stopping time, and input actions.
+---
+
 # 5. A pause menu
 
 ## A key for it

@@ -1,3 +1,7 @@
+---
+description: A gem that turns and can be collected.
+---
+
 # 2. Your first script
 
 ## Make a gem

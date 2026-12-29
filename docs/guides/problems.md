@@ -1,3 +1,7 @@
+---
+description: Where settings and logs are, and what to do when something doesn't work.
+---
+
 # Help with problems
 
 | Problem | What helps |

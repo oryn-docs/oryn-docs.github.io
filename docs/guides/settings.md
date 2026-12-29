@@ -1,3 +1,7 @@
+---
+description: "What players can change: volumes, screen, picture quality and keys."
+---
+
 # Game settings
 
 Volumes, full screen, keys: what players want to change differs from game to game. The engine knows the usual settings and does what they say. Your project decides which of them its players can change.
