@@ -65,6 +65,7 @@ An agent that is connected to the editor doesn't need them for scripts: `get_scr
 - Ask it to **test**: with `step_simulation` it can hold keys, advance the game by an exact time, and read what happened.
 - Ask it to **check the scene** when it has finished: `check_scene` finds things that float, bodies inside of each other and goals that cannot be reached.
 - Ask for **explained pictures**: with names, boxes, collision shapes or walkable ground drawn in, it understands a level much better.
+- In a multiplayer game, it can **play with itself**: the tool `multiplayer` adds players who join your running game, holds their keys, and shows what each of them sees, also with a slow connection. You find them in *View > Multiplayer*.
 - Let it write [game tests](testing.md). They show in seconds whether something that worked still does.
 - Point to things by selecting them; the agent sees what is selected.
 - Agents can't hear, but can measure which sounds play and how loud they are.

@@ -20,6 +20,8 @@ Scripts ask for **actions** such as *Jump* or *Fire*, not for keys. Which keys b
 
 Players can change the keys for themselves if you [allow it](../guides/settings.md). Your scripts don't notice: they ask for actions.
 
+When [several play together](../guides/multiplayer.md#what-players-do), `self.entity.input` is the same for the player that an object belongs to.
+
 You don't need any of this to make a character walk: the *Player* component does that by itself.
 
 !!! note

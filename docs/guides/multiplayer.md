@@ -1,13 +1,14 @@
 ---
-description: Hosting, joining, shared objects, messages between scripts, and dedicated servers.
+description: Hosting, joining, characters of players, shared objects, functions on other computers, messages, and dedicated servers.
 ---
 
 # Playing together
 
 Up to 16 players can meet in one game.
 
-!!! note "Still growing"
-    Players can connect, share objects and send each other messages. Each player's own character isn't shared by itself yet: tell the others about it with messages.
+The [tutorial](../tutorial/7-two-players.md) turns the gem hunt into a game for two, step by step. This page explains what is behind it.
+
+One computer decides what happens: **the server**. That is whoever hosts, or a program on which nobody plays. The others tell it what their players do, and show what it tells them.
 
 ## How players connect
 
@@ -55,7 +56,10 @@ A door, a ball or an enemy should be the same for everybody. Select it, then *Ad
 - where it moves, turned and scaled; bodies fall and roll on the server only
 - its animations
 - changes of its components, such as another colour or a light that goes off
+- its sounds and bursts of particles, if a script on the server starts them
 - that a script on the server creates or destroys it
+
+The same goes for everything beneath it in the hierarchy.
 
 Whoever joins later gets everything as it is at that moment. The others see it a tenth of a second late, but smooth, and their own characters can bump into it.
 
@@ -72,11 +76,9 @@ class Rain(Script):
             game.after(10, ball.destroy)      # is gone for everybody
 ```
 
-What is beneath a shared object only moves along with it. Give it a *Network* component of its own if more should be seen.
-
 ### Its scripts
 
-Scripts of a shared object run **on the server only**. Otherwise, every computer would open the door by itself. Two lines in the class change what the others get:
+Scripts of a shared object, and of what is beneath it, run **on the server only**. Otherwise, every computer would open the door by itself. Two lines in the class change what the others get:
 
 ```python
 from oryn import Script, game
@@ -97,7 +99,92 @@ class Boss(Script):
 - `shared` lists attributes that reach everybody: numbers, texts, `Vec3`, objects, and lists and dicts of them. Any script can read them, such as one that shows `game.find("Boss").get_script("Boss").health`.
 - `everywhere` is for what each computer can do by itself, such as an effect. Ask `game.network.is_server` before anything that counts.
 
-### The scene
+## Characters of players
+
+A shared object can belong to a player. Give each one who comes a character:
+
+```python
+from oryn import Script, game
+
+class Players(Script):
+    def on_player_join(self, event):
+        hero = game.place("../prefabs/Hero.prefab", (0, 1, 0))
+        hero.network.owner = event.player
+```
+
+The prefab needs the components *Player* and *Network*, and a camera beneath it. Everything else happens by itself:
+
+- The keys of this player move it, and **it moves at once** on their screen, however long messages take. The server does the same steps, and what happens there counts. If it was different, the character is corrected smoothly.
+- They look through its camera. The cameras of other players are ignored.
+- Everybody else sees it move with its animations.
+- When the player leaves, it is removed. With *Stays* in the component, it belongs to the server again instead.
+
+This script has to run on the server only, so its object has a *Network* component, too. Whoever hosts plays as well, and gets `on_connected` instead of `on_player_join`; the [tutorial](../tutorial/7-two-players.md#who-plays-along) has the whole script.
+
+A script asks `entity.owner` for the number of the player, and `entity.mine` whether that is the one at this computer.
+
+### What players do
+
+`input` is for the keys of this computer. In a script that runs on the server, use `self.entity.input` instead: it is what the player does to whom the object belongs.
+
+```python
+from oryn import Script, game
+
+class Blaster(Script):
+    def update(self, dt):
+        if self.entity.input.pressed("Fire"):
+            aim = self.entity.input.aim     # where this player looks
+            hit = game.raycast(self.entity.position, aim, 50, ignored=self.entity)
+            self.entity.burst(20)           # seen by everybody
+            if hit and hit.entity and hit.entity.player:
+                print(self.entity.name, "has hit", hit.entity.name)
+```
+
+Without a connection, it is the same as `input`, so the script also works for one player.
+
+!!! note "What is not predicted"
+    Only characters with a *Player* component move without delay. Vehicles, thrown things and whatever else belongs to a player follow the server. A hit counts where the others are on the server, which is a moment ahead of what a player with a slow connection sees.
+
+## Functions on another computer
+
+A line above a function says where it runs:
+
+```python
+from oryn import Script, game, on_everybody, on_owner, on_server
+
+class Hero(Script):
+    coins = 0
+
+    @on_server
+    def buy(self, item):               # a menu of the player calls it
+        if item == "sword" and self.coins >= 10:
+            self.coins -= 10
+            self.cheer(item)
+            self.tell("Yours!")
+
+    @on_everybody
+    def cheer(self, item):             # the server calls it
+        self.entity.burst(30)
+
+    @on_owner
+    def tell(self, text):              # likewise
+        game.find("Note").ui.text = text
+```
+
+| | Who calls | Where it runs |
+|---|---|---|
+| `@on_server` | The player that the object belongs to, or the server | On the server |
+| `@on_server(anybody=True)` | Every player | On the server; `game.network.caller` says who it was |
+| `@on_everybody` | The server | On all computers |
+| `@on_owner` | The server | At the player that the object belongs to |
+
+The menu of a player calls it as usual: `game.find("Hero 2").get_script("Hero").buy("sword")`. Nothing comes back, as the answer would take too long. Without a connection, these are ordinary functions.
+
+## Sounds and effects
+
+`burst()`, `play_sound()` and `game.play_sound()` reach everybody if the script only runs on the server, and otherwise only happen here. `everybody=True` or `False` decides it yourself. Whoever joins later doesn't hear sounds that have started before.
+
+## The scene
 
 Everybody is in the scene of the server. `game.load_scene()` on the server takes all players along; the others cannot change it.
 
@@ -131,15 +218,19 @@ class Gems(Script):
 - `game.network.open = False` on the server lets nobody else in, such as while a round is on.
 
 !!! warning "Don't believe everything"
-    On the server, check what players say: a changed game could send anything. The engine only makes sure that a message can be read.
+    On the server, check what players say: a changed game could send anything. The engine makes sure that messages can be read, that nobody moves the characters of others or faster than time passes, and that players only call what `@on_server` allows. Whether somebody has the coins is up to you. `game.network.remove(player)` ends the connection of a cheater.
 
 ## Trying it out
 
-1. Press **Play**, open *View > Multiplayer* and choose **Host**.
+Save the scene, press **Play** and open *View > Multiplayer*:
 
-    ![The Multiplayer window](../img/multiplayer.webp){ width="421" height="206" }
+![The Multiplayer window](../img/multiplayer.webp){ width="421" height="322" }
 
-2. Start the same project with `OrynPlayer.exe "My Game.oryn"`. Its script joins `127.0.0.1`, which is this computer.
+- **Add a player in a window** opens the game once more, which joins yours. Click into a window to play as its player. All of them close when you stop.
+- **Slower by** and **Lost** make the connection worse on purpose. Between homes, 30 to 50 ms each way are usual, and hardly anything gets lost. Try 150 ms, too.
+- An [agent](agents.md) can add players as well, which it controls itself.
+
+A [game test](testing.md#with-several-players) can do the same by itself. And `OrynPlayer.exe "My Game.oryn" --join 127.0.0.1 --name Ben` joins at once from a terminal; `--delay 50 --loss 2` make its connection worse.
 
 ## A dedicated server
 

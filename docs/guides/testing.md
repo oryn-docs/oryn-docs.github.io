@@ -58,6 +58,29 @@ Tests are `.test` files in the folder `tests` of the project. One can also write
 
 Values are compared with `is`, `isNot`, `atLeast`, `atMost` or `contains`.
 
+## With several players
+
+In a project with [multiplayer](multiplayer.md), type names at *Who joins*. The test then hosts the game, and these players join before the first step, each with a copy of the game. Every step can be one of theirs:
+
+```json
+{
+  "about": "Ben can open the door for everybody",
+  "scene": "scenes/Level 1.scene",
+  "players": ["Ben", "Cleo"],
+  "delay": 50,
+  "steps": [
+    {"player": "Cleo", "hold": {"Move": [0, 1]}},
+    {"player": "Ben", "click": "Open"},
+    {"player": "Cleo", "until": {"entity": "Door", "property": "position", "atLeast": [0, 2, 0]}, "seconds": 5}
+  ]
+}
+```
+
+- Without `player`, a step is one of the first player, or looks at the server if the project only has dedicated ones.
+- *during the next steps, too* (no `seconds` in the file) lets a player go on while others do something.
+- `delay` in milliseconds for each message and `loss` in percent make the connection worse.
+- Such a test takes as long as it plays, and its course can differ a little each time, as messages do. Use *until* rather than exact times.
+
 ## Without the editor
 
 Both of these run in a terminal and need no window or graphics card, so a server for automatic builds can do it:

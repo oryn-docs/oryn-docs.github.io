@@ -73,6 +73,7 @@ nav:
       - 4. A guard: tutorial/4-guard.md
       - 5. A pause menu: tutorial/5-pause-menu.md
       - 6. Building the game: tutorial/6-build.md
+      - 7. Playing by two: tutorial/7-two-players.md
   - Scripting:
       - scripting/index.md
       - Values in the Inspector: scripting/properties.md

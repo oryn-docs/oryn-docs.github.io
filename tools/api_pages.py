@@ -26,6 +26,7 @@ class Source:
         text = re.sub(r"^type (\w+) = ", r"\1 = ", text, flags=re.M)
         self.lines = text.splitlines()
         self.classes = {n.name: n for n in ast.parse(text).body if isinstance(n, ast.ClassDef)}
+        self.functions = {n.name: n for n in reversed(ast.parse(text).body) if isinstance(n, ast.FunctionDef)}
         self.types = {n.targets[0].id: ast.unparse(n.value) for n in ast.parse(text).body if isinstance(n, ast.Assign)}
 
     def comment(self, node):
@@ -124,6 +125,12 @@ def pages():
                 out += [f"## {name}", ""]
             out += [prose(ast.get_docstring(source.classes[name])), ""]
             out += class_body(source, name, 2 if len(classes) == 1 or file == "game" and n == 0 else 3)
+        if file == "script":
+            out += ["## Functions on another computer", "", "In a multiplayer game, a line above a function of a script says where it runs: "
+                    "`from oryn import Script, on_server`. See [playing together](../../guides/multiplayer.md#functions-on-another-computer). "
+                    "Without a connection, they are ordinary functions. Arguments can be what messages can be, and entities; code is never sent.", ""]
+            for name in ("on_server", "on_everybody", "on_owner"):
+                out += [f"### @{name} {{ #{name} }}", "", prose(ast.get_docstring(source.functions[name])), ""]
         if file == "events":
             kinds = re.findall(r"'(\w+)'", source.types["EventType"])
             out += ["## Types of events", "", "For `game.on()`:", "", ", ".join(f"`{k}`" for k in kinds), ""]

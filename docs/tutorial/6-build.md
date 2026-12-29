@@ -17,6 +17,7 @@ Press *Build*. A moment later there is a folder `build/Gem Hunt` in your project
 
 ## Where to go from here
 
+- **Friends who play along**: [playing by two](7-two-players.md).
 - **More levels**: save the scene under another name with *Save As*, change it, and go there with `game.load_scene("Level 2")`. See [levels and saved games](../scripting/saving.md).
 - **Footsteps, a torch, a lift**: see [recipes](../scripting/recipes.md).
 - **Sounds and music**: see [sound](../guides/sound.md).
