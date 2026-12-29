@@ -102,5 +102,6 @@ nav:
       - Sound: guides/sound.md
       - Light and particles: guides/effects.md
       - Projects and builds: guides/projects.md
+      - Playing together: guides/multiplayer.md
       - AI agents: guides/agents.md
       - Help with problems: guides/problems.md

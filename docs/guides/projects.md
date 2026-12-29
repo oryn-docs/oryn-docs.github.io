@@ -10,7 +10,7 @@ Keep everything that the game uses inside of the project folder. Files outside w
 
 *File > Build Game* puts it into `build/<name>`.
 
-![The Project window](../img/project.webp){ width="478" height="559" }
+![The Project window](../img/project.webp){ width="478" height="736" }
 
 - **In it are** all ticked scenes and the models, textures, sounds and scripts that they use.
 - **Files that scripts name** come along, such as `"../sounds/chime.wav"`. If a script puts a name together from parts, the build can't know it: add the folder under *Also in the game*.
@@ -22,5 +22,7 @@ Keep everything that the game uses inside of the project folder. Files outside w
 | Saved games | `%LOCALAPPDATA%\<name>\saves` |
 | [Settings of the player](settings.md) | `%LOCALAPPDATA%\<name>\settings.json` |
 | Errors | `%LOCALAPPDATA%\<name>\errors.txt` |
+
+For a multiplayer game with dedicated servers, *Build server* makes the server as a [program of its own](multiplayer.md#a-dedicated-server).
 
 Licences of the libraries are in `licences.txt` beside the game. Leave that file there when you give it to others.

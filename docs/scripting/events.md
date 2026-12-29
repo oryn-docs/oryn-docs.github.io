@@ -13,6 +13,8 @@ Give your class any of these functions, and the engine calls them. None is requi
 | `on_click(self, event)` | A button was clicked, on this object or beneath it |
 | `on_change(self, event)` | A slider or toggle was moved: `event.entity.ui.value` |
 | `on_setting(self, event)` | The player has changed a [setting](../guides/settings.md), in all scripts: `event.name` |
+| `on_connected(self, event)`, `on_disconnected(self, event)` | This game hosts or has joined another one, or the connection has ended; see [Playing together](../guides/multiplayer.md) |
+| `on_player_join(self, event)`, `on_player_leave(self, event)` | `event.name` came or went |
 | `on_animation(self, event)` | The animation reached an event, such as a step: `event.text` |
 | `on_sound_end(self, event)` | Its sound has ended |
 | `on_arrive(self, event)` | Its navigator is there, or `event.text == "unreachable"` |

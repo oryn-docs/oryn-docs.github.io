@@ -36,7 +36,7 @@
 
 ## More windows
 
-![The View menu](../img/view-menu.webp){ width="184" height="510" }
+![The View menu](../img/view-menu.webp){ width="184" height="526" }
 
 - *Game Events* lists what happens in the running game, and what scripts `print`.
 - *Input Mapping* sets [which keys do what](../scripting/input.md).

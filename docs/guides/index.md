@@ -11,5 +11,6 @@
 | [Sound](sound.md) | Effects, music, volumes |
 | [Light and particles](effects.md) | The sun, lamps, the sky, glow, fire, smoke and sparks |
 | [Projects and builds](projects.md) | What belongs to a game, and how to give it to others |
+| [Playing together](multiplayer.md) | Hosting, joining and dedicated servers |
 | [AI agents](agents.md) | Letting an agent work in your scene |
 | [Help with problems](problems.md) | When something doesn't work |
