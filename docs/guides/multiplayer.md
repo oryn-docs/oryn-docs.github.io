@@ -3,7 +3,7 @@
 Up to 16 players can meet in one game.
 
 !!! note "Still growing"
-    Players can connect and see who is there. Sharing objects and movement between them comes next.
+    Players can connect, share objects and send each other messages. Each player's own character isn't shared by itself yet: tell the others about it with messages.
 
 ## How players connect
 
@@ -43,6 +43,91 @@ class Lobby(Script):
 - `join()` takes a moment. Afterwards, every script hears `on_connected` or `on_disconnected`.
 - `game.network.is_server` is true on the computer that decides what happens. Without a connection, that is always this one.
 - The connection stays when the scene changes.
+
+## Shared objects
+
+A door, a ball or an enemy should be the same for everybody. Select it, then *Add component > Network*. The server now decides about it, and the others see what happens there:
+
+- where it moves, turned and scaled; bodies fall and roll on the server only
+- its animations
+- changes of its components, such as another colour or a light that goes off
+- that a script on the server creates or destroys it
+
+Whoever joins later gets everything as it is at that moment. The others see it a tenth of a second late, but smooth, and their own characters can bump into it.
+
+```python
+from oryn import Script, game
+
+class Rain(Script):
+    def start(self):
+        game.every(2, self.drop)
+
+    def drop(self):
+        if game.network.is_server:
+            ball = game.spawn("Sphere", (0, 8, 0), scale=0.5, network={})
+            game.after(10, ball.destroy)      # is gone for everybody
+```
+
+What is beneath a shared object only moves along with it. Give it a *Network* component of its own if more should be seen.
+
+### Its scripts
+
+Scripts of a shared object run **on the server only**. Otherwise, every computer would open the door by itself. Two lines in the class change what the others get:
+
+```python
+from oryn import Script, game
+
+class Boss(Script):
+    shared = ("health",)     # the same for everybody
+    everywhere = True        # also runs on the other computers
+
+    health = 100
+
+    def on_collision(self, event):
+        if game.network.is_server and event.speed > 5:
+            self.health -= 10
+            if self.health <= 0:
+                self.entity.destroy()
+```
+
+- `shared` lists attributes that reach everybody: numbers, texts, `Vec3`, objects, and lists and dicts of them. Any script can read them, such as one that shows `game.find("Boss").get_script("Boss").health`.
+- `everywhere` is for what each computer can do by itself, such as an effect. Ask `game.network.is_server` before anything that counts.
+
+### The scene
+
+Everybody is in the scene of the server. `game.load_scene()` on the server takes all players along; the others cannot change it.
+
+## Messages
+
+`send()` calls `on_message` in all scripts on the other side. Players can only tell the server; the server tells everybody, or one player with `to=`. This way, one computer decides, and nobody can take a gem that is already gone. Here with a dedicated server:
+
+```python
+from oryn import Script, game
+
+class Gems(Script):
+    def start(self):
+        self.left = {1, 2, 3}      # only counts on the server
+
+    def on_trigger_enter(self, event):
+        if event.other and event.other.player:
+            game.network.send("take", 2)
+
+    def on_message(self, event):
+        if event.name == "take" and game.network.is_server:
+            if event.data in (1, 2, 3) and event.data in self.left:
+                self.left.remove(event.data)
+                game.network.send("taken", {"gem": event.data, "by": event.player})
+        elif event.name == "taken":
+            print("Gem", event.data["gem"], "belongs to player", event.data["by"])
+```
+
+- Data can be numbers, texts, `Vec3`, lists and dicts.
+- For positions, use `fast=True` about 20 times per second. Some get lost, which doesn't matter, as the next one is on its way.
+- The sender doesn't get its own message.
+- `game.network.open = False` on the server lets nobody else in, such as while a round is on.
+
+!!! warning "Don't believe everything"
+    On the server, check what players say: a changed game could send anything. The engine only makes sure that a message can be read.
 
 ## Trying it out
 

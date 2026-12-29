@@ -6,6 +6,7 @@
 |---|---|
 | Panel | A background that arranges what is in it |
 | Text, Picture | Shows something |
+| Text field | The player can write in it, such as a name. `on_change` while they write, `on_click` after ++enter++ |
 | Button, Slider, Toggle | Can be used with the mouse, the arrow keys and ++enter++, or a gamepad |
 | Bar | Shows a value, such as health |
 

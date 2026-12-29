@@ -9,6 +9,7 @@ A **scene** is a list of objects, called *entities* in scripts. Each has a name,
 | Physics, Joint | [Collides, falls, and is connected with others](../guides/physics.md) |
 | Player, Camera | [Is controlled by the player; shows the game](../guides/players.md) |
 | Navigator | [Walks by itself](../guides/navigation.md) |
+| Network | [The same for all players](../guides/multiplayer.md#shared-objects), in projects with multiplayer |
 | Animation, Bone | [Plays the clips of a model; follows one of its bones](../guides/animation.md) |
 | Sound, Listener | [Plays a sound; hears the game](../guides/sound.md) |
 | User Interface | [A part of a menu or display](../guides/menus.md) |
