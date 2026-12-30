@@ -35,7 +35,7 @@ theme:
     - toc.follow
 
 extra_css: [css/oryn.css]
-hooks: [tools/api_pages.py, tools/agent_files.py]
+hooks: [tools/api_pages.py, tools/node_page.py, tools/agent_files.py]
 plugins:
   - search
   - glightbox  # a click shows a picture in full size
@@ -84,6 +84,8 @@ nav:
       - Levels and saved games: scripting/saving.md
       - Finding mistakes: scripting/debugging.md
       - Recipes: scripting/recipes.md
+      - Scripts as graphs: scripting/graphs.md
+      - All nodes: scripting/nodes.md
       - Reference:
           - scripting/api/index.md
           - Script: scripting/api/script.md

@@ -19,6 +19,7 @@ INTRO = """Oryn is a game engine for Windows with an editor. Games are written i
 - Multiply by `dt` whatever happens over time, and never wait with `time.sleep`: use `game.after()`.
 - `entity.position.y = 1` does not work. Replace all of it: `entity.position = entity.position.replace(y=1)`.
 - To write scripts, read [everything about scripting in one file]({base}scripting/llms-full.txt), or only [the API with explanations]({base}{stub}).
+- People who don't write code can draw scripts as .graph files, see [scripts as graphs]({base}scripting/graphs/index.md).
 - An agent that is connected to the open editor over MCP gets the API of exactly that version with the tool `get_script_api`.
 """
 pages = {}  # path of the source: (page, Markdown)

@@ -21,6 +21,8 @@ To use one that is there, choose *Add script…*, or drag it from the Assets pan
 
 Beside your scripts, the editor puts a file `oryn.pyi`. It describes everything that scripts can use, so that editors such as Visual Studio Code can complete names, show explanations and point out mistakes.
 
+Prefer to draw? Tick *As a graph* when you make a script. See [scripts as graphs](graphs.md).
+
 ## The most important things
 
 | You want to… | |

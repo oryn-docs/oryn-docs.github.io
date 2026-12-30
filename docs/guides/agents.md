@@ -21,7 +21,7 @@ claude mcp add --transport http vulkan-engine http://127.0.0.1:8765/mcp
 |---|---|
 | Read-only | Look at the scene and take pictures |
 | Can edit | Change the scene, play, and build the game |
-| Can edit and write scripts | Also write Python files in the asset folder |
+| Can edit and write scripts | Also write [Python files and graphs](../scripting/graphs.md) in the asset folder |
 
 !!! warning "Think before you allow scripts"
     Scripts can do anything on your computer that you can. Read what an agent has written before you play.
@@ -61,6 +61,7 @@ An agent that is connected to the editor doesn't need them for scripts: `get_scr
 
 ## Good to know
 
+- If you don't read code, ask for a **graph** instead of a script: then you see what it does, and can change it.
 - *Activity* shows what the agent has done.
 - Ask it to **test**: with `step_simulation` it can hold keys, advance the game by an exact time, and read what happened.
 - Ask it to **check the scene** when it has finished: `check_scene` finds things that float, bodies inside of each other and goals that cannot be reached.

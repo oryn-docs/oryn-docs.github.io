@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "description": "Can be collected",
+  "variables": [
+    {"name":"points","type":"number","value":1,"hint":"for the score"}
+  ],
+  "nodes": [
+    {"id":1,"kind":"enter","at":[0.0,0.0],"values":{"only":"Player"}},
+    {"id":2,"kind":"add_game_value","at":[270.0,0.0],"values":{"name":"score"}},
+    {"id":3,"kind":"get","at":[0.0,140.0],"values":{"variable":"points"}},
+    {"id":4,"kind":"find","at":[540.0,130.0],"values":{"name":"Score"}},
+    {"id":5,"kind":"join","at":[540.0,230.0],"values":{"a":"Score: "}},
+    {"id":6,"kind":"set_text","at":[810.0,0.0]},
+    {"id":7,"kind":"destroy","at":[1080.0,0.0]}
+  ],
+  "links": [
+    ["1.then","2.do"],
+    ["3.value","2.by"],
+    ["2.then","6.do"],
+    ["4.entity","6.entity"],
+    ["2.total","5.b"],
+    ["5.text","6.text"],
+    ["6.then","7.do"]
+  ]
+}
