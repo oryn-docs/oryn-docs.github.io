@@ -61,4 +61,4 @@ Zooming the map is a single property: `game.find("Map camera").camera.orthograph
 
 ## What is not in the picture
 
-Menus, dark corners (ambient occlusion) and grass far away from the player. At most eight pictures are drawn at once. A real mirror needs more than a camera; that is still to come.
+Menus, dark corners (ambient occlusion) and grass far away from the player. At most eight pictures are drawn at once. For a mirror, there is a [setting of the material](mirrors.md).

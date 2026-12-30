@@ -12,6 +12,7 @@ description: What all the guides are about.
 | [Landscapes](terrain.md) | Hills, materials, grass and trees |
 | [Large worlds](large-worlds.md) | Loading only what is near |
 | [Players and cameras](players.md) | A character to control, first and third person, cutscenes |
+| [Mirrors, glass and water](mirrors.md) | Flat mirrors and polished floors, and materials that one sees through |
 | [Screens and maps](screens.md) | What a camera sees, on a screen or as a minimap, and views without perspective |
 | [Physics and joints](physics.md) | Bodies and their shapes, triggers, collision layers, doors and chains |
 | [Menus and displays](menus.md) | Texts, buttons, sliders and bars |

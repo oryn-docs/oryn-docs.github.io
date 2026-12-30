@@ -13,6 +13,7 @@ What a surface looks like is under *Material* in the Inspector.
 | **Color** | Of the whole surface. It is multiplied with the *Color map* |
 | **Roughness** | 0 is like a mirror, 1 is matt |
 | **Metallic** | 0 for wood, stone and plastic, 1 for metal |
+| **Mirror**, **Opacity**, **Refraction**, **Clarity**, **Waves** | For [mirrors, glass and water](mirrors.md) |
 | **Glow** | How bright it shines by itself. It [doesn't light](effects.md) anything around it |
 
 Models bring their own materials. Choose *Custom* to give them another one.
