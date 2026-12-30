@@ -23,7 +23,11 @@ Turn on **Mirror** for something flat: a wall, a pane, a floor, a plane.
 !!! warning "Use it for a few things"
     The scene is drawn once more for each mirror. Only the largest ones in view get that, one to four of them by the picture quality, and the others reflect the sky. Several objects in the same plane, such as the tiles of a floor, count as one.
 
-Balls and other round things cannot be mirrors; they reflect the [sky picture](effects.md).
+## Everything else that shines
+
+Balls, cars and other things that are not flat reflect what is around them with **Reflections** in the *Environment* panel. It is on in new scenes. The smoother and the more metallic a surface is, the more you see; from a *Roughness* of 0.6, there is nothing.
+
+It is quick, but only knows what is in the picture. What is outside of it, or on the side that you don't see, is replaced by the [sky](effects.md). For a wall mirror or a floor that matters, turn on *Mirror*.
 
 ## Glass
 

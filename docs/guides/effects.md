@@ -39,8 +39,9 @@ Under *Environment > Picture*:
 | Contrast, Colors | Of everything; colours at 0 are black and white |
 | Glow | Around what is very bright, such as flames |
 | Dark corners | Less light where things touch, and in corners |
+| Reflections | Smooth surfaces show what is around them. For mirrors and shiny floors, see [Mirrors, glass and water](mirrors.md) |
 
-New scenes start with a little glow and dark corners. Older ones look as before until you change this.
+New scenes start with a little glow, dark corners and reflections. Older ones look as before until you change this.
 
 ## Particles
 
