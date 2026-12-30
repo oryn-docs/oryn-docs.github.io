@@ -6,6 +6,23 @@ A project is one file, such as `Gem Hunt.oryn`, with `assets/` and `scenes/` bes
 
 Keep everything that the game uses inside of the project folder. Files outside work on your computer, but get lost when you move the folder; a build points them out.
 
+## Renaming and moving files
+
+Right-click a file in the *Assets* panel and choose *Rename or move*. Put a folder in front of the name to move it there, such as `walls/red bricks.png`. The folder is made if there is none.
+
+![The window for renaming a file](../img/rename.webp){ width="459" height="142" }
+
+Every scene, prefab, material and model of the project that uses the file uses it under its new name from then on. *Undo* doesn't bring the old name back, but you can rename it again.
+
+!!! warning
+    If you move files in Windows Explorer instead, what used them no longer finds them.
+
+Scripts are yours, so the editor doesn't change them. It tells you which line names the file:
+
+```text
+assets/scripts/build.py has to be corrected by hand, line 4
+```
+
 ## The finished game
 
 *File > Build Game* puts it into `build/<name>`.
