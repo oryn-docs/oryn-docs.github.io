@@ -97,6 +97,7 @@ nav:
       - guides/index.md
       - Building levels: guides/building.md
       - Materials: guides/materials.md
+      - Decals: guides/decals.md
       - Landscapes: guides/terrain.md
       - Large worlds: guides/large-worlds.md
       - Players and cameras: guides/players.md

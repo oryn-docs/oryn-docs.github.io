@@ -29,6 +29,8 @@ Drag a picture from the *Assets* panel onto an object, or onto one of the fields
 | **Occlusion** | Dark where little light gets into cracks |
 | **Glow map** | Which places glow, and in which colour: lit windows, or the lamps of a machine |
 
+With ++ctrl++ held, the picture becomes a [decal](decals.md) at that place instead.
+
 Dropped onto an object, a file finds its field by its name: `wall_normal.png`, `wall_ao.png` or `wall_emissive.png`. **Tiling** repeats them all.
 
 ## One material for many objects
