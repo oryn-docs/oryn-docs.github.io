@@ -52,6 +52,10 @@ enemy = game.place("../prefabs/Guard.prefab", (4, 0, -8), rotation=(0, 90, 0))
 
 Right-click an object and choose **Lock**. It then can't be selected in the viewport, moved or deleted by accident, with everything beneath it. [Agents](agents.md) can't change it either. The padlock in the Inspector unlocks it.
 
+## Hiding
+
+++h++ hides the selected objects, such as the roof of a house while you furnish it. They are only gone in the editor: the game, and pictures from its cameras, show them. *Edit > Show Everything* brings them all back.
+
 ## Checking the scene
 
 *View > Check Scene* finds what is easy to overlook: missing files, bodies inside of each other, things that hang in the air, places that nobody can walk to, buttons that cover each other, a scene without light, and scripts with errors. Click a line to go there.

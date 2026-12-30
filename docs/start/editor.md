@@ -33,17 +33,41 @@ description: The panels, moving through the scene, and the most important keys.
 | ++w++ / ++e++ / ++r++ | Arrows to move, rings to turn, handles to scale |
 | ++l++ | Along the axes of the world or of the object |
 | Hold ++ctrl++ while dragging | Snap to steps |
+| ++ctrl++ or ++shift++ and click | Select several objects |
+| Drag over the view with the left button | Select all that is completely within the box |
+| ++ctrl+c++ / ++ctrl+x++ / ++ctrl+v++ | Copy, cut and paste, also into another scene |
 | ++ctrl+d++ / ++del++ | Duplicate / delete, with everything beneath it |
+| ++ctrl+g++ | Group: puts what is selected beneath a new object |
+| ++h++ | Hide or show, only in the editor |
 | ++end++ | Let the object down onto what is below it |
 | ++ctrl+z++ / ++ctrl+y++ | Undo / redo, up to 100 steps |
+| ++ctrl+a++ / ++esc++ | Select everything / nothing |
 | ++ctrl+s++ | Save the scene |
 | ++ctrl+p++ | Play or stop |
 
 *Edit > Duplicate Many* makes rows and grids. Right-click an object in the hierarchy to **lock** it, so that it isn't moved by accident, or to make a [prefab](../guides/building.md#prefabs) of it.
 
+## Several objects at once
+
+![Three objects are selected; the Inspector changes all of them](../img/several.webp){ width="1600" height="900" }
+
+What you do to one of them is done to all: move, turn and scale them with the arrows, or change a value in the Inspector. Only that value becomes the same; everything else about them stays different.
+
+In the hierarchy, ++shift++ and a click selects everything in between, and dragging one row moves all that are selected.
+
+**Search** above the hierarchy finds objects by name, by what they are, such as `light` or `sound`, or by their script. ++enter++ selects all that were found. So `light`, ++enter++, and a new *Intensity* changes all lights of a level.
+
+## Lining up
+
+While you drag something along an arrow, it stops where its sides or its middle are level with those of another object. Lines show with which one. The button beside *Snap* turns that off.
+
+## Going back
+
+*Edit > Undo List* shows what each of the last 100 steps has done, and marks those of an [agent](../guides/agents.md). Click one to go back to how the scene was after it, and forth again.
+
 ## More windows
 
-![The View menu](../img/view-menu.webp){ width="184" height="583" }
+![The View menu](../img/view-menu.webp){ width="158" height="562" }
 
 - *Check Scene* finds [mistakes that are easy to overlook](../guides/building.md#checking-the-scene).
 - *Game Tests* [plays the game by itself](../guides/testing.md) and says what doesn't work.

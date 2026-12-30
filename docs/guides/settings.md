@@ -10,7 +10,7 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 
 *View > Game Settings* lists them. Tick what players can change, and set what it is at first. The rest stays as it is there. This needs a [project](projects.md).
 
-![The Game Settings window](../img/game-settings.webp){ width="558" height="619" }
+![The Game Settings window](../img/game-settings.webp){ width="558" height="620" }
 
 | Setting | Name in scripts | |
 |---|---|---|
