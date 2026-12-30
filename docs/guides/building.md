@@ -25,7 +25,7 @@ They collide exactly as they look, so one can walk up the stairs and through the
 A prefab is an object with everything beneath it, saved as a file: a house, a lamp, an enemy with its script. Place it as often as you like. When the file changes, all copies follow, in all scenes.
 
 1. Right-click an object in the hierarchy and choose **Make prefab**. The file is in `assets/prefabs`.
-2. Drag it from the *Assets* panel into the scene, or double-click it.
+2. Drag it from the *Assets* panel, which shows a picture of it, into the scene, or double-click it.
 3. Change one copy, and choose in the Inspector:
 
 | | |

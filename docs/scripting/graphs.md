@@ -37,6 +37,19 @@ each gem now has its own number of points in the Inspector.
 !!! example "A finished one to look at"
     `examples/Graph Gem/Graph Gem.oryn` in the folder of the engine has gems that turn, count, and come back after a while, all from one graph.
 
+## Seeing it run
+
+Play the game while the graph is open in *View > Graph*:
+
+![A graph while the game runs: the nodes that were just done have a green outline and a number](../img/graph-running.webp){ width="1266" }
+
+- **Green outlines and lines** show what has just been done. They fade after a moment.
+- **The number** in the head of a node says how often it was done. A node without one was never reached: look at the condition before it.
+- **Small labels** beside the dots are the last values.
+- **Several objects** with the same graph: select one in the hierarchy to see its own. The top says which one it is.
+
+Pause the game to look at it in peace. This only takes time for the graph that you look at, and none in a finished game.
+
 ## Things to know
 
 - **What a line means**: an arrow has only one line leading away from it. To do two things, let one follow the other, or use *One after another*. Several lines may lead *to* the same node.

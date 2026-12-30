@@ -63,7 +63,7 @@ An agent that is connected to the editor doesn't need them for scripts: `get_scr
 
 - If you don't read code, ask for a **graph** instead of a script: then you see what it does, and can change it.
 - *Activity* shows what the agent has done.
-- Ask it to **test**: with `step_simulation` it can hold keys, advance the game by an exact time, and read what happened.
+- Ask it to **test**: with `step_simulation` it can hold keys, advance the game by an exact time, and read what happened. For a graph, it also learns which nodes were done, and with which values.
 - Ask it to **check the scene** when it has finished: `check_scene` finds things that float, bodies inside of each other and goals that cannot be reached.
 - Ask for **explained pictures**: with names, boxes, collision shapes or walkable ground drawn in, it understands a level much better.
 - In a multiplayer game, it can **play with itself**: the tool `multiplayer` adds players who join your running game, holds their keys, and shows what each of them sees, also with a slow connection. You find them in *View > Multiplayer*.

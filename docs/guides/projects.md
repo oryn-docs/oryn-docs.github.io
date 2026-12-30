@@ -23,6 +23,14 @@ Scripts are yours, so the editor doesn't change them. It tells you which line na
 assets/scripts/build.py has to be corrected by hand, line 4
 ```
 
+### Scenes
+
+*File > Rename Scene* renames the open scene. *View > Project* has *Rename...* beside each scene. The project, its tests, graphs, and values of scripts in the Inspector use the new name from then on,
+and a landscape that belongs to the scene is renamed with it. Lines of Python that name the scene are listed, for you to correct.
+
+!!! warning
+    Saved games remember the name of their scene. Those from before no longer load, so rename scenes before you give your game to others.
+
 ## The finished game
 
 *File > Build Game* puts it into `build/<name>`.
