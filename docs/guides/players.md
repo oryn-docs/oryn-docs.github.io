@@ -33,6 +33,10 @@ A player pushes loose objects out of its way, rides on lifts, and stays down whi
 
 Without any camera, the view circles around the player.
 
+Turn off **Perspective** for a strategy game seen from above, or a 2D game seen from the side: things are then the same size at any distance, and *Height* is how many metres fit from the top to the bottom.
+
+A camera can also draw into a picture, for [screens and maps](screens.md).
+
 ## Several cameras
 
 The camera that *started last* is shown. Each has a start time, a duration (0: until another one starts) and a time to glide to it (0: a cut). This opens with two shots, then glides into the player's eyes:

@@ -101,6 +101,7 @@ nav:
       - Landscapes: guides/terrain.md
       - Large worlds: guides/large-worlds.md
       - Players and cameras: guides/players.md
+      - Screens and maps: guides/screens.md
       - Physics and joints: guides/physics.md
       - Menus and displays: guides/menus.md
       - Game settings: guides/settings.md
