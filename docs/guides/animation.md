@@ -10,13 +10,32 @@ A `.glb` or `.gltf` model with clips gets an *Animation* component. Choose a cli
 
 ## States
 
-*View > Animation* shows how it works inside:
+*View > Animation* opens the editor for the selected character. The boxes are **states**, each of which plays a clip. The arrows are **transitions**: when one state leads to another.
 
-- **States** play a clip, or blend several by a number, such as from walking to running by speed.
-- **Transitions** fade from one state to another when conditions apply.
-- **Parameters** are the numbers and switches that conditions ask for. Some fill themselves, such as the speed or whether it is on the ground.
+![States, a blend by speed, and the timeline with an event](../img/animation-editor.webp){ width="1382" height="592" }
+
+- **Add a state**: right-click an empty place and choose a clip. The one with the green arrow is played first.
+- **Connect two**: drag the dot at the right edge of a state to the other one. Then add conditions on the right, such as *speed is above 0.1*, or tick *After* to go on when the clip has ended.
+- **Look at it**: click a state or an arrow, and the character shows it at once, without playing the game.
+- The mouse wheel zooms, and dragging an empty place moves the picture.
+
+While the game runs, the window shows which state is played right now, and the values of all parameters.
+
+**Parameters**, on the left, are the numbers and switches that conditions ask for. Some fill themselves, such as the speed or whether it is on the ground. Scripts set the others.
+
+## Blending
+
+A state can mix several clips: from standing to walking to running, by speed. Choose *Blend clips by parameters* as what it plays, and the parameter.
+
+The line below the states shows where each clip is. Click into it to try a speed out, and drag a clip to where it fits. With a second parameter it becomes a plane, for example to walk sideways as well.
+
+## Events
+
+The timeline at the bottom belongs to the clip that is shown. A double-click adds an event at that time; drag it to where the foot touches the ground, and give it a name. When the clip gets there, scripts and sounds hear of it, such as for [footsteps](../scripting/recipes.md#footsteps).
+
+## Layers and IK
+
 - **Layers** play on top of each other: wave with one arm while walking.
-- **Events** are reported at a certain time of a clip, such as for [footsteps](../scripting/recipes.md#footsteps).
 - **IK** lets a hand reach for an object, the head look at something, or feet stand properly on stairs.
 
 ## Scripts
