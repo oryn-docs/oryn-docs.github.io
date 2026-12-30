@@ -110,6 +110,7 @@ nav:
       - Physics and joints: guides/physics.md
       - Menus and displays: guides/menus.md
       - Game settings: guides/settings.md
+      - Languages: guides/languages.md
       - Characters that walk: guides/navigation.md
       - Animation: guides/animation.md
       - Sound: guides/sound.md

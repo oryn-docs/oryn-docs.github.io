@@ -2,9 +2,10 @@
 
 Save the scene, then choose *File > Build Game*.
 
-![The Project window with name, first scene, window size and the Build button](../img/project.webp){ width="478" height="736" }
+![The Project window with name, first scene, window size and the Build button](../img/project.webp){ width="480" height="724" }
 
 - *Name* is also the name of the program and its window.
+- *Icon*, *Version* and *Author* are what Windows shows about it. You can leave them empty.
 - *Starts with* is the first scene.
 - *Full screen*, or the size of the window.
 

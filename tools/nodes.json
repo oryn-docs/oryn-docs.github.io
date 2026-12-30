@@ -154,6 +154,7 @@
   "mix_vectors": {"title":"Mix vectors","is":"value","in":["a: vector = [0.0,0.0,0.0]","b: vector = [0.0,0.0,0.0]","part: number = 0.5"],"out":["vector: vector"],"help":"0 is a, 1 is b. Also for colours"}
  },
  "Texts": {
+  "translate": {"title":"Translate","is":"value","in":["text: text"],"out":["text: text"],"help":"Into the language of the player, from the table of the project (View > Languages). Menus do this by themselves with whole texts"},
   "join": {"title":"Join texts","is":"value","in":["a: text = \"\"","b: text = \"\"","c: text = \"\""],"out":["text: text"]},
   "number_text": {"title":"Number as text","is":"value","in":["number: number = 0.0","decimals: number = 0.0 (value only)"],"out":["text: text"]},
   "contains": {"title":"Contains","is":"value","in":["text: text = \"\"","part: text = \"\""],"out":["yes: bool"]}

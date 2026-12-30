@@ -67,7 +67,7 @@ While you drag something along an arrow, it stops where its sides or its middle 
 
 ## More windows
 
-![The View menu](../img/view-menu.webp){ width="158" height="562" }
+![The View menu](../img/view-menu.webp){ width="167" height="629" }
 
 - *Check Scene* finds [mistakes that are easy to overlook](../guides/building.md#checking-the-scene).
 - *Game Tests* [plays the game by itself](../guides/testing.md) and says what doesn't work.
@@ -75,6 +75,7 @@ While you drag something along an arrow, it stops where its sides or its middle 
 - *Input Mapping* sets [which keys do what](../scripting/input.md).
 - *Animation*, *Sound Mixer*, *Collision Layers* and *Saved Games* belong to their [guides](../guides/index.md).
 - *Game Settings* decides [what players can change](../guides/settings.md).
+- *Languages* has [what the texts are called](../guides/languages.md) in other languages.
 - *Collision Shapes* shows [what bodies really collide as](../guides/physics.md#shapes).
 - *Walkable Ground* shows where [characters can walk by themselves](../guides/navigation.md).
 - *Performance* shows where the time of each frame goes.

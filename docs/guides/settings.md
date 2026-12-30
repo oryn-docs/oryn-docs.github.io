@@ -24,6 +24,7 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 | Volume, and that of each group | `volume`, `volume:Music`… | Multiplies the [volumes of the scene](sound.md#volumes) |
 | Camera speed, Invert | `sensitivity`, `invert_x`, `invert_y` | For cameras that players turn |
 | Vibration | `vibration` | Whether gamepads [shake](../scripting/input.md#vibration) |
+| Language | `language` | Only in projects with [several languages](languages.md). *Automatic* is that of Windows |
 | Keys | | Players can change the [Input Mapping](../scripting/input.md) for themselves |
 
 !!! note
@@ -33,7 +34,7 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 
 *UI > Settings menu* in the Hierarchy adds a menu with everything that is ticked. It works without a script.
 
-![The settings menu](../img/settings-menu.webp){ width="987" height="586" }
+![The settings menu](../img/settings-menu.webp){ width="960" height="682" }
 
 It is made of ordinary [panels, sliders and buttons](menus.md). Change colours, texts and order as you like, or delete what you don't need. If you tick more settings later, add a slider, toggle or button by hand, and choose what it is for under *Setting* in the Inspector:
 
@@ -43,6 +44,8 @@ It is made of ordinary [panels, sliders and buttons](menus.md). Change colours, 
 | Toggle | Switches something on or off |
 | Button | Goes to the next choice, waits for a new key, sets everything back, or closes the menu |
 | Text, Bar | Shows the value |
+
+**Keys** have two buttons in each row: click one, then press the new key. The second one is for another key that does the same; ++backspace++ takes it away again. If another action uses the key already, the two swap.
 
 Only one thing is up to you: opening it. This script belongs on a button of your main menu or pause menu.
 

@@ -17,6 +17,7 @@ description: What all the guides are about.
 | [Physics and joints](physics.md) | Bodies and their shapes, triggers, collision layers, doors and chains |
 | [Menus and displays](menus.md) | Texts, buttons, sliders and bars |
 | [Game settings](settings.md) | What players can change, and a menu for it |
+| [Languages](languages.md) | Texts in the language of each player |
 | [Characters that walk](navigation.md) | Enemies and others that find their way |
 | [Animation](animation.md) | Clips, states, and hands that reach for things |
 | [Sound](sound.md) | Effects, music, volumes |

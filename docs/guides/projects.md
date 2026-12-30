@@ -35,8 +35,9 @@ and a landscape that belongs to the scene is renamed with it. Lines of Python th
 
 *File > Build Game* puts it into `build/<name>`.
 
-![The Project window](../img/project.webp){ width="478" height="736" }
+![The Project window](../img/project.webp){ width="480" height="724" }
 
+- **Icon, Version and Author** are what Windows shows about the program. The icon is a picture in your project, best with 256 x 256 pixels or more and nothing around it.
 - **In it are** all ticked scenes and the models, textures, sounds and scripts that they use.
 - **Files that scripts name** come along, such as `"../sounds/chime.wav"`. If a script puts a name together from parts, the build can't know it: add the folder under *Also in the game*.
 - **The next build** only does what has changed.
@@ -47,6 +48,25 @@ and a landscape that belongs to the scene is renamed with it. Lines of Python th
 | Saved games | `%LOCALAPPDATA%\<name>\saves` |
 | [Settings of the player](settings.md) | `%LOCALAPPDATA%\<name>\settings.json` |
 | Errors | `%LOCALAPPDATA%\<name>\errors.txt` |
+
+### The loading screen
+
+When `game.load_scene()` goes to a scene with many files, a bar shows how far it is, and the picture doesn't stand still. If it takes less than a moment, players don't see it at all.
+
+For a screen of your own:
+
+1. Make a panel with *Stretch* 1 and 1, and put pictures and texts on it.
+2. Add a *Bar* or a *Text* and choose *How far a scene has loaded* as its *Setting*.
+3. Save the panel as a [prefab](building.md), and delete it from the scene.
+4. Choose the prefab under *Loading screen* in *View > Project*. *None* keeps the last picture until the next scene is there.
+
+Scripts don't run on this screen.
+
+### If the graphics card is lost
+
+Windows sometimes resets a graphics card, such as when its driver is updated. The game then starts again by itself and goes on where it was. A game that was connected to others starts from the beginning.
+
+### A server
 
 For a multiplayer game with dedicated servers, *Build server* makes the server as a [program of its own](multiplayer.md#a-dedicated-server).
 
