@@ -79,4 +79,22 @@ self.entity.particles.active = False   # those that are there live on
 self.entity.burst(50)                  # so many at once, also right before destroy()
 ```
 
-They are moved by the graphics card, so tens of thousands are no problem. Smoke fades out softly where it meets the ground. They don't bounce off things yet.
+They are moved by the graphics card, so tens of thousands are no problem. Smoke fades out softly where it meets the ground.
+
+### Bouncing, snow and rain
+
+*When they hit* says what happens to particles at a floor, a wall, a landscape or a character:
+
+![Sparks bounce down a ramp, snow stays on a ball and the floor](../img/particles-hit.webp){ width="1000" height="430" }
+
+| | For |
+|---|---|
+| Nothing | Fire and smoke. They go through everything |
+| Bounce | Sparks, which start with it. *Bounciness* is how much of their speed they keep |
+| Stay | Snow, ash and leaves. They lie there until their *Lifetime* is over |
+| Disappear | Rain |
+
+For snow over a small place, start with *Sparks*: a wide *Area* high above, *Speed* 0.2, *Spread* 360°, *Gravity* 0.12, *Stretch* 0, *Lifetime* 7, white without *Shines*, and *Stay*.
+
+!!! note
+    Particles only hit what is in the picture. If the camera looks away, those that fall meanwhile go through the floor.
