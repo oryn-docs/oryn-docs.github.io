@@ -19,6 +19,7 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 | Frame rate limit | `fps_limit` | Saves power and keeps laptops quiet |
 | Picture quality | `quality` | Low to very high; *Automatic* suits the graphics card. See [below](#picture-quality) |
 | Resolution scale | `render_scale` | Draws the scene smaller and enlarges it. Menus stay sharp |
+| Steady picture | `steady_picture` | On at first: smooth edges, nothing shimmers. See [below](#steady-picture) |
 | HDR, HDR brightness | `hdr`, `hdr_brightness` | Only in projects with [HDR](#hdr-screens) |
 | Volume, and that of each group | `volume`, `volume:Music`… | Multiplies the [volumes of the scene](sound.md#volumes) |
 | Camera speed, Invert | `sensitivity`, `invert_x`, `invert_y` | For cameras that players turn |
@@ -65,8 +66,8 @@ At the bottom of the window, type a name such as `difficulty`, and choose whethe
 
 | | Low | Medium | High | Very high |
 |---|---|---|---|---|
-| Edges smoothed (MSAA) | 2x | 2x | 4x | 8x |
-| Resolution of the scene | 75 % | 100 % | 100 % | 100 % |
+| Edges smoothed (MSAA) | – | 2x | 4x | 8x |
+| Resolution of the scene | 75 % | 85 % | 100 % | 100 % |
 | Shadows of the sun | 2 ranges, near | 3 ranges | 4 ranges | 4 ranges, sharpest |
 | Dark corners | – | yes | yes | finest |
 | Soft edges of smoke | – | yes | yes | yes |
@@ -75,6 +76,16 @@ At the bottom of the window, type a name such as `difficulty`, and choose whethe
 A new player starts with *Automatic*, which goes by the memory of the graphics card. Under *Picture quality* in the Game Settings window, untick levels that your game shouldn't offer.
 
 To see your game as others do, choose a level under *View > Picture Quality*. It only changes the editor. *View > Performance* shows what it costs.
+
+### Steady picture
+
+Fences, wires and bricks far away tend to flicker when the camera moves. *Steady picture* mixes each picture with the ones before it, so that they stay calm. It also brings back most of the detail when the scene is drawn smaller than the window:
+
+![A character and thin bars at low quality, with and without Steady picture](../img/steady-picture.webp){ width="1000" height="400" }
+
+This is a small part of the window at *Low*, enlarged four times.
+
+It is on at first. The picture gets a little softer by it, so some players prefer it off: tick the setting to let them choose. Without it, *Low* smooths edges 2x and *Medium* draws the scene at 100 %. In the editor, it is *View > Steady Picture*.
 
 ## HDR screens
 
