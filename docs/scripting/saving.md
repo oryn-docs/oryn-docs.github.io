@@ -32,6 +32,7 @@ That saves **everything about the running game**: objects, movements, animations
 
 - **Attributes** can be numbers, texts, `Vec3`, lists, dictionaries, sets, entities, other scripts and methods. What can't be saved, such as an open file, is left out and reported in *Game Events*.
 - **Timers and listeners** are saved if they call a method, such as `game.after(3, self.explode)`, but not with a `lambda`.
+- **Functions with `yield`** that are waiting [end](time.md#in-saved-games); what `move_to` and `change` do goes on.
 - After loading, `on_load` is called instead of `start`.
 
 Volumes, keys and other [settings of the player](../guides/settings.md) are not part of a saved game.

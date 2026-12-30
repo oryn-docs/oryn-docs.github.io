@@ -33,10 +33,24 @@ A component that the object doesn't have is `None`. So `if other.player:` asks w
 ```python
 player = game.find("Player 1")             # by its name, or None
 lights = [e for e in game.entities if e.light]
+enemies = game.tagged("enemy")             # by a tag
 parts = self.entity.children
 ```
 
 Finding in `start` and keeping the result is faster than in every `update`. Better still, use a [value in the Inspector](properties.md#pointing-to-other-objects).
+
+### Tags
+
+A tag says what an object is. Give it some with *Add component > Tags* in the Inspector, or in scripts:
+
+```python
+self.entity.add_tag("burning")
+if event.other and event.other.has_tag("enemy"):
+    ...
+nearest = game.tagged("enemy", near=self.entity.position, radius=20)[:1]  # the nearest first
+```
+
+An object can have several. The search in the hierarchy finds them, too.
 
 ## Removing objects
 
@@ -49,6 +63,8 @@ game.after(2, self.explode)              # once, in 2 seconds
 tick = game.every(0.5, self.blink)       # again and again
 game.cancel(tick)
 ```
+
+To do several things one after another, a function with [`yield`](time.md) is easier.
 
 Timers follow the time of the game: they stand still in a pause.
 

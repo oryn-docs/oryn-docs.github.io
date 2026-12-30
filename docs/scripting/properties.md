@@ -11,7 +11,7 @@ Values that you assign directly in the class can be set for each object in the I
 - The editor reads the values without running the file.
 - Only differences are stored: if you change a default in the script, all objects that haven't set their own value get the new one. The arrow beside a value brings back the default.
 
-![Values of a script in the Inspector](../img/script-values.webp){ width="340" height="596" }
+![Values of a script in the Inspector](../img/script-kinds.webp){ width="327" height="668" }
 
 ## Pointing to other objects
 
@@ -24,6 +24,32 @@ if self.owner:
 
 An entity that has been destroyed is false in conditions as well, so this one check covers both.
 
+## One of several texts
+
+`Literal` makes a list to choose from:
+
+```python
+from typing import Literal
+from oryn import Script
+
+class Guard(Script):
+    mood: Literal["calm", "nervous", "angry"] = "calm"
+```
+
+## Lists
+
+A list can have numbers, texts, true or false, `Vec3` or objects, but only one of these kinds:
+
+```python
+from oryn import Entity, Script
+
+class Patrol(Script):
+    way: list[Entity] = []     # where it goes, one after another
+    drops = ["Coin", "Heart"]  # what it leaves behind
+```
+
+For an empty list, say what belongs into it, as with `way`. In the Inspector, *Add* adds one, and the number in front can be dragged to another place. Each object gets a list of its own.
+
 ## Values of one object
 
 What each object needs for itself, but nobody has to set, belongs into `start`:
@@ -31,5 +57,5 @@ What each object needs for itself, but nobody has to set, belongs into `start`:
 ```python
 def start(self):
     self.health = 100
-    self.visited = []  # never put lists into the class: all objects would share one
+    self.visited = {}  # never put this into the class: all objects would share one
 ```

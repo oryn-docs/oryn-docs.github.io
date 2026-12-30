@@ -32,6 +32,7 @@ Prefer to draw? Tick *As a graph* when you make a script. See [scripts as graphs
 | Set values in the editor | [Values in the Inspector](properties.md) |
 | Move things | [Moving and physics](movement.md) |
 | Create, find and remove objects, or wait | [Creating, finding, timers](world.md) |
+| Let something happen step by step, or fade | [Things that take a while](time.md) |
 | Ask what the player does | [Input](input.md) |
 | Change levels, save the game | [Levels and saved games](saving.md) |
 | Show a text or a menu | [Menus and displays](../guides/menus.md) |
@@ -39,7 +40,7 @@ Prefer to draw? Tick *As a graph* when you make a script. See [scripts as graphs
 ## Rules to remember
 
 - **Multiply by `dt`** whatever happens over time: `speed * dt`. Otherwise the game is faster on faster computers.
-- **Never wait** with `time.sleep` or long loops, because the whole game waits. Use [`game.after`](world.md#timers).
+- **Never wait** with `time.sleep` or long loops, because the whole game waits. Use [`yield`](time.md) or [`game.after`](world.md#timers).
 - **Positions can't be changed in part**, only replaced: `entity.position += (0, 1, 0)` works, `entity.position.y = 1` doesn't. Use `entity.position = entity.position.replace(y=1)`.
 - **Save while the game runs.** Running scripts get the new code and keep their values.
 

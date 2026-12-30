@@ -23,6 +23,7 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 | HDR, HDR brightness | `hdr`, `hdr_brightness` | Only in projects with [HDR](#hdr-screens) |
 | Volume, and that of each group | `volume`, `volume:Music`… | Multiplies the [volumes of the scene](sound.md#volumes) |
 | Camera speed, Invert | `sensitivity`, `invert_x`, `invert_y` | For cameras that players turn |
+| Vibration | `vibration` | Whether gamepads [shake](../scripting/input.md#vibration) |
 | Keys | | Players can change the [Input Mapping](../scripting/input.md) for themselves |
 
 !!! note

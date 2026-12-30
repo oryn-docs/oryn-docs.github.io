@@ -80,6 +80,7 @@ nav:
       - When functions are called: scripting/events.md
       - Moving and physics: scripting/movement.md
       - Creating, finding, timers: scripting/world.md
+      - Things that take a while: scripting/time.md
       - Input: scripting/input.md
       - Levels and saved games: scripting/saving.md
       - Finding mistakes: scripting/debugging.md

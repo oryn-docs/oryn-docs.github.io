@@ -20,6 +20,16 @@ Scripts ask for **actions** such as *Jump* or *Fire*, not for keys. Which keys b
 
 Players can change the keys for themselves if you [allow it](../guides/settings.md). Your scripts don't notice: they ask for actions.
 
+## Vibration
+
+```python
+input.vibrate(strong=0.8, weak=0.3, seconds=0.25)
+```
+
+Shakes the gamepad, with its heavy and its light motor from 0 to 1. It works with gamepads that behave like those of an Xbox. Players can turn it off with the setting [`vibration`](../guides/settings.md).
+
+## Several players
+
 When [several play together](../guides/multiplayer.md#what-players-do), `self.entity.input` is the same for the player that an object belongs to.
 
 You don't need any of this to make a character walk: the *Player* component does that by itself.

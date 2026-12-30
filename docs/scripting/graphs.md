@@ -40,7 +40,7 @@ each gem now has its own number of points in the Inspector.
 ## Things to know
 
 - **What a line means**: an arrow has only one line leading away from it. To do two things, let one follow the other, or use *One after another*. Several lines may lead *to* the same node.
-- **Over time**: *In each frame* runs many times per second. Multiply speeds by its *seconds*, or the game is faster on faster computers.
+- **Over time**: *In each frame* runs many times per second. Multiply speeds by its *seconds*, or the game is faster on faster computers. *Move over time*, *Turn over time* and *Change over time* do all of it with one node.
 - **Waiting**: *Wait* goes on later, without stopping the game. What was known before, such as who came in, still is.
 - **Dots of another colour** can be linked if the value can be turned into what is needed: an object becomes its position or its name, and anything becomes a text.
 - **Nothing linked** to a dot means the value that the node shows. Click the node to change it.

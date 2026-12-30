@@ -1,3 +1,5 @@
+from typing import Literal
+
 from oryn import Entity, Script, Vec3
 
 
@@ -9,6 +11,8 @@ class Lamp(Script):
     label = "Hall"                 # a text
     offset = Vec3(0, 2, 0)         # three numbers
     owner: Entity | None = None    # an object of the scene
+    mood: Literal["calm", "wild"] = "calm"  # one of these texts
+    times = [0.5, 1.5]             # a list
 
     _secret = 1     # starts with _: not shown
     MAX_BLINKS = 9  # all capitals: not shown

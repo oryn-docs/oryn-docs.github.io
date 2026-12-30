@@ -10,6 +10,7 @@ Give your class any of these functions, and the engine calls them. None is requi
 |---|---|
 | `start(self)` | At the start of the game, or when the object is created. All other scripts exist already |
 | `update(self, dt)` | In every frame, before things move. `dt` is the time since the last frame in seconds |
+| `fixed_update(self, dt)` | Before each step of the physics, always 60 times per second. For [what pushes bodies](movement.md#forces) |
 | `on_collision(self, event)` | Something hits the object: `event.other`, `event.speed`, `event.point` |
 | `on_collision_end(self, event)` | They no longer touch |
 | `on_trigger_enter(self, event)` | Something comes into its trigger area, or it goes into one |
@@ -34,9 +35,10 @@ Give your class any of these functions, and the engine calls them. None is requi
 1. Input is read
 2. Timers of `game.after` and `game.every`
 3. `update` of all scripts
-4. Physics: things move and collide
-5. The events of this frame: `on_collision`, `on_trigger_enter`…
-6. Cameras, then the picture
+4. What [takes a while](time.md): `move_to`, `change`, and functions with `yield`
+5. Physics: things move and collide, with `fixed_update` before each step
+6. The events of this frame: `on_collision`, `on_trigger_enter`…
+7. Cameras, then the picture
 
 ## Listening to other objects
 

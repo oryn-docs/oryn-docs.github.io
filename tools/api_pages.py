@@ -11,7 +11,7 @@ PAGES = {
     "script": ("Script", ["Script"], "The base class of all scripts. The engine calls these functions if your class has them; "
                "see [when functions are called](../events.md)."),
     "entity": ("Entity", ["Entity"], "An object in the world. `self.entity` is the one that a script belongs to."),
-    "game": ("game", ["Game", "Environment", "Settings", "SavedGame", "Network", "NetworkPlayer"], "The running game: `from oryn import game`."),
+    "game": ("game", ["Game", "Task", "Environment", "Settings", "SavedGame", "Network", "NetworkPlayer"], "The running game: `from oryn import game`."),
     "input": ("input", ["Input"], "What the player does: `from oryn import input`. See [input](../input.md)."),
     "vec3": ("Vec3", ["Vec3"], "Positions, directions and colours."),
     "events": ("Events and hits", ["Event", "Hit"], "What event functions and `game.raycast()` tell you."),
