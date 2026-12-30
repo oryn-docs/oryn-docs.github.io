@@ -20,6 +20,7 @@ Volumes, full screen, keys: what players want to change differs from game to gam
 | Picture quality | `quality` | Low to very high; *Automatic* suits the graphics card. See [below](#picture-quality) |
 | Resolution scale | `render_scale` | Draws the scene smaller and enlarges it. Menus stay sharp |
 | Steady picture | `steady_picture` | On at first: smooth edges, nothing shimmers. See [below](#steady-picture) |
+| Upscaling | `upscaling` | How a scene that is drawn smaller becomes large: *Built in* or *AMD FSR 2*. See [below](#upscaling) |
 | HDR, HDR brightness | `hdr`, `hdr_brightness` | Only in projects with [HDR](#hdr-screens) |
 | Volume, and that of each group | `volume`, `volume:Music`… | Multiplies the [volumes of the scene](sound.md#volumes) |
 | Camera speed, Invert | `sensitivity`, `invert_x`, `invert_y` | For cameras that players turn |
@@ -90,6 +91,15 @@ Fences, wires and bricks far away tend to flicker when the camera moves. *Steady
 This is a small part of the window at *Low*, enlarged four times.
 
 It is on at first. The picture gets a little softer by it, so some players prefer it off: tick the setting to let them choose. Without it, *Low* smooths edges 2x and *Medium* draws the scene at 100 %. In the editor, it is *View > Steady Picture*.
+
+### Upscaling
+
+With *Steady picture* and a *Resolution scale* below 100 %, *Upscaling* decides how the picture becomes as large as the window:
+
+- *Built in* is the fastest, and good down to about two thirds of the resolution.
+- *AMD FSR 2* keeps small and moving things sharper at half of the resolution. It takes the graphics card a little longer: 0.6 ms in Full HD on an RTX 3070 Ti Laptop. It is made for cards of every make.
+
+It pays off where the scene itself takes long, for example on 4K screens. Tick both settings to let players choose. To compare them in the editor, use *View > Resolution*; agents use the tool `set_quality` with `scale` and `fsr`.
 
 ## HDR screens
 
