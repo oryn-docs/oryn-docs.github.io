@@ -8,7 +8,7 @@ description: Where settings and logs are, and what to do when something doesn't 
 |---|---|
 | The editor doesn't start | Update the driver of the graphics card; it has to support Vulkan 1.3 |
 | It is slow | Use a *Release* build. *View > Performance* shows where the time goes |
-| Everything is dark | The scene has no light: add a *Directional light*, or a [sky picture](effects.md#a-picture-as-the-sky) |
+| Everything is dark | The scene has no light: add a *Directional light*, or a sky [by the time of day](sky.md) or [from a picture](effects.md#a-picture-as-the-sky) |
 | Scripts don't run | The editor asked whether to run them, and you chose *Play without scripts*. Press play again |
 | A script has a red message | See [finding mistakes](../scripting/debugging.md) |
 | Objects fall through the floor | The floor needs *Physics* with *Body* *Static* |

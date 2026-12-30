@@ -37,6 +37,12 @@ Under *Environment*:
 
 For beams through a window, you need a room, the sun outside, both with shadows, and little *Ambient* light. A *Spot* light in fog is a street lamp or a torch.
 
+Scripts can change all of this while playing with `game.environment`, see [Day and night](sky.md#in-scripts).
+
+## A sky by the time of day
+
+*Environment > Day and night* draws a sky with sun, clouds, stars and moon, which lights the scene. See [Day and night](sky.md).
+
 ## A picture as the sky
 
 Under *Environment > Sky picture*, choose a picture of all directions, twice as wide as high. It is seen behind everything, lights the scene from all sides, and metals reflect it. `.hdr` files are best, because they know how bright the sky really is; there are many free ones on the internet. An ordinary picture works, too.

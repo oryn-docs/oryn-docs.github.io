@@ -59,7 +59,7 @@ A door, a ball or an enemy should be the same for everybody. Select it, then *Ad
 - its sounds and bursts of particles, if a script on the server starts them
 - that a script on the server creates or destroys it
 
-The same goes for everything beneath it in the hierarchy.
+The same goes for everything beneath it in the hierarchy. [Time of day, fog and the rest of the environment](sky.md#playing-together) are those of the server without adding anything.
 
 Whoever joins later gets everything as it is at that moment. The others see it a tenth of a second late, but smooth, and their own characters can bump into it.
 

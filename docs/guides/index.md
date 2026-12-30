@@ -21,6 +21,7 @@ description: What all the guides are about.
 | [Animation](animation.md) | Clips, states, and hands that reach for things |
 | [Sound](sound.md) | Effects, music, volumes |
 | [Light and particles](effects.md) | The sun, lamps, the sky, glow, fire, smoke and sparks |
+| [Day and night](sky.md) | A sky with sun, clouds and stars by the time of day, and changing the weather from scripts |
 | [Projects and builds](projects.md) | What belongs to a game, and how to give it to others |
 | [Testing the game](testing.md) | Tests that play by themselves |
 | [Playing together](multiplayer.md) | Hosting, joining, characters of players, shared objects and dedicated servers |

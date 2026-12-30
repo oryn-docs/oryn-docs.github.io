@@ -110,6 +110,7 @@ nav:
       - Animation: guides/animation.md
       - Sound: guides/sound.md
       - Light and particles: guides/effects.md
+      - Day and night: guides/sky.md
       - Projects and builds: guides/projects.md
       - Testing the game: guides/testing.md
       - Playing together: guides/multiplayer.md
