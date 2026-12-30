@@ -18,7 +18,24 @@ All of them can throw shadows. *Range* is how far a light reaches: keep it as sm
 
 The sun throws shadows up to *Shadow range* under *Environment*, sharper near the camera than far away.
 
+**Size** makes shadows natural: sharp where things touch, softer farther away. For lamps it is in metres, 0.1 for a bulb; for the sun in degrees, 0.5 for the real one and 5 for a hazy day. 0 is equally soft everywhere, and quicker.
+
 *Glow* of a material makes the surface bright, but doesn't light anything around it. Add a light for that.
+
+## Fog and beams of light
+
+![Sunlight falls through windows into a hazy room, and a lamp shines down on a robot](../img/beams.webp){ width="1234" height="676" }
+
+Under *Environment*:
+
+| | |
+|---|---|
+| Fog | How dense it is. 0.02 to 0.05 is haze, 0.2 is thick |
+| Fog color | What you see where no light falls into it. Dark colours let beams stand out |
+| Light in fog | Beams of the sun and the glow around lamps, with the shadows in them |
+| Fog height | Over how many metres it gets thinner towards the top. 1 or 2 is mist on the ground |
+
+For beams through a window, you need a room, the sun outside, both with shadows, and little *Ambient* light. A *Spot* light in fog is a street lamp or a torch.
 
 ## A picture as the sky
 
