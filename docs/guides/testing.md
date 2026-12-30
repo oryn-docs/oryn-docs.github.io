@@ -94,3 +94,28 @@ VulkanEngine.exe --build "My Game.oryn"
 
 !!! warning "Scripts run without asking"
     Whoever starts `--test` in a terminal wants the scripts of the project to run. In the editor, only those run that you have allowed.
+
+## Has it become slower?
+
+After a larger change to your game, compare how fast its scenes are:
+
+```powershell
+VulkanEngine.exe --measure "My Game.oryn" --output before.json
+# ... change something ...
+VulkanEngine.exe --measure "My Game.oryn" --compare before.json
+```
+
+Every scene is played for some seconds, several times, without a window that you see. For each, it tells how many milliseconds a frame takes:
+
+| | |
+|---|---|
+| `game` | Scripts, physics, animation and menus, on the processor |
+| `drawing` | Preparing the picture, on the processor |
+| `graphics` | Drawing it, on the graphics card |
+
+For 60 pictures per second, `game` and `drawing` together have to stay below 16 ms, and so does `graphics`. The second command says `SLOWER` for what takes clearly longer than before, and ends with the code 1 then.
+
+- Close other programs meanwhile, and keep a laptop plugged in.
+- Behind the project, you can name single scenes. `--quality Low` shows how it is for players with less; the usual is *High*, at 1920 x 1080.
+- No keys are pressed, so make sure that the camera of the scene shows something worth measuring from the start. Scripts run without asking, as above.
+- This needs a graphics card, and results are only compared with those of the same computer.

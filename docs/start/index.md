@@ -32,4 +32,11 @@ The first build takes a while because of the libraries. You can also open the fo
 *File > Open Project* and choose `Oryn Demo.oryn` in the folder of the engine. Its scene `character.scene` has a character, stairs, a sliding door and gems.
 Press ++ctrl+p++ to play, click into the picture, and move with ++w++ ++a++ ++s++ ++d++ and the mouse. ++esc++ frees the mouse, ++ctrl+p++ stops.
 
+There are finished small games to look into, too, in the folder `examples` of the engine. When you press play for the first time, the editor asks whether their scripts may run.
+
+| Project | What it shows |
+|---|---|
+| `examples/Gem Hunt` | The game that [the tutorial](../tutorial/index.md) makes: gems, a door, a guard, a pause menu, and [tests](../guides/testing.md) |
+| `examples/Graph Gem` | Gems that count and come back, [drawn as a graph](../scripting/graphs.md) without any code |
+
 Then go on with [the editor](editor.md), or start right away with [the tutorial](../tutorial/index.md).

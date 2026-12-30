@@ -34,6 +34,9 @@ Everything is saved at once, also while the game runs. ++ctrl+z++ in the window 
 Choose *Add variable* on the left, call it `points`, and drag from *by* of *Add to game value* to the left: the menu offers *Get points*. As *Inspector* is ticked,
 each gem now has its own number of points in the Inspector.
 
+!!! example "A finished one to look at"
+    `examples/Graph Gem/Graph Gem.oryn` in the folder of the engine has gems that turn, count, and come back after a while, all from one graph.
+
 ## Things to know
 
 - **What a line means**: an arrow has only one line leading away from it. To do two things, let one follow the other, or use *One after another*. Several lines may lead *to* the same node.

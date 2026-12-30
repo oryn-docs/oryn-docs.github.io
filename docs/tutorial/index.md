@@ -15,4 +15,4 @@ You will make a small, complete game: collect five gems in a walled yard while a
 | [7. Playing by two](7-two-players.md) | If you like: hosting, joining, and a character for everybody |
 
 You need the [engine](../start/index.md) and no knowledge of game engines. A little Python helps, but you can also copy all scripts:
-each page shows them completely, and they are [on GitHub](https://github.com/oryn-docs/oryn-docs.github.io/tree/main/examples) as well.
+each page shows them completely. The finished game for one player is in the folder of the engine: open `examples/Gem Hunt/Gem Hunt.oryn` if you want to compare. The scripts for two are [on GitHub](https://github.com/oryn-docs/oryn-docs.github.io/tree/main/examples).
