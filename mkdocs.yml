@@ -96,6 +96,7 @@ nav:
   - Guides:
       - guides/index.md
       - Building levels: guides/building.md
+      - Models from files: guides/models.md
       - Materials: guides/materials.md
       - Decals: guides/decals.md
       - Landscapes: guides/terrain.md
