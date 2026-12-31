@@ -14,6 +14,8 @@ Bodies beneath a dynamic one in the hierarchy become a part of it, so a table ca
 
 *Shape* under *Physics* can replace the shape of the mesh by a **box, sphere, capsule, cylinder** or **hull** (as if wrapped in foil). Simple shapes are faster, and often better: a tree is only in the way with its trunk, and a barrel in the shape of a capsule doesn't get caught on edges. *Size* and *Place* are parts of the object's size, so 1 is as large as the object.
 
+Detailed models that don't move collide as a simpler version of themselves, which is right within a centimetre. For what players squeeze past all the time, such as doors, a box is still better: it is faster, and nobody gets caught on the handle.
+
 *View > Collision Shapes* shows what everything really collides as, also while you play:
 
 ![Collision shapes: green walls, an orange door and barrel, yellow gems, and blue figures](../img/collision.webp){ width="990" height="592" }

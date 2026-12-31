@@ -115,6 +115,8 @@ Every scene is played for some seconds, several times, without a window that you
 
 For 60 pictures per second, `game` and `drawing` together have to stay below 16 ms, and so does `graphics`. The second command says `SLOWER` for what takes clearly longer than before, and ends with the code 1 then.
 
+`worst` is what one frame in a hundred takes longer than, on the processor and on the graphics card. If it is far above the rest, the game stutters although it is fast on average.
+
 - Close other programs meanwhile, and keep a laptop plugged in.
 - Behind the project, you can name single scenes. `--quality Low` shows how it is for players with less; the usual is *High*, at 1920 x 1080.
 - No keys are pressed, so make sure that the camera of the scene shows something worth measuring from the start. Scripts run without asking, as above.

@@ -22,6 +22,10 @@ The sun throws shadows up to *Shadow range* under *Environment*, sharper near th
 
 *Glow* of a material makes the surface bright, but doesn't light anything around it. Add a light for that.
 
+**A lamp that looks right** is a *Point* light with *Shadows* where its bulb is, a bulb with *Glow*, and a shade that lets the light out: turn off *Casts shadows* in the *Mesh* section of glass and cloth. Leave it on for a shade of metal, which only lets light out below. Without that, the lamp stands in its own shadow. In a script, it is `entity.mesh.shadows = False`.
+
+48 views can have shadows at a time: a point light takes 6, a spot 1. The lights that look largest get them, and the others shine through walls, so give lamps a small *Range* and don't light every room at once.
+
 ## Fog and beams of light
 
 ![Sunlight falls through windows into a hazy room, and a lamp shines down on a robot](../img/beams.webp){ width="1234" height="676" }
