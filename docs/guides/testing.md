@@ -22,6 +22,7 @@ They run without a window and faster than the game, in exact steps. The same tes
 | **Click** | A button or toggle, by its name |
 | **Type** | Into the text field that is chosen |
 | **Expect** | Something has to be so now, or the test fails |
+| **Picture** | Keeps what the player sees at this moment, in the folder `build/test pictures` of the project |
 
 With **until**, *Hold*, *Walk* and *Wait* go on until something is as expected, and fail if it takes longer. That is better than guessing how long a way takes.
 
@@ -58,6 +59,18 @@ Tests are `.test` files in the folder `tests` of the project. One can also write
 
 Values are compared with `is`, `isNot`, `atLeast`, `atMost` or `contains`.
 
+## Pictures
+
+Numbers can't tell whether a sword is in the hand or beside it. A *Picture* step (`{"picture": "The fight"}` in the file) keeps what the player sees at that moment as a PNG of 1920 x 1080. The game stands still while it is taken, so tests take the same course with and without it.
+
+These tests are drawn from their first frame, so they take longer, and need a graphics card. In a terminal, say where the pictures should go. Without `--pictures` the steps are passed over, and no graphics card is needed:
+
+```powershell
+VulkanEngine.exe --test "My Game.oryn" tests/Fight.test --pictures shots
+```
+
+Agents get the paths of the pictures in the result of a test, and can look at them.
+
 ## With several players
 
 In a project with [multiplayer](multiplayer.md), type names at *Who joins*. The test then hosts the game, and these players join before the first step, each with a copy of the game. Every step can be one of theirs:
@@ -83,7 +96,7 @@ In a project with [multiplayer](multiplayer.md), type names at *Who joins*. The 
 
 ## Without the editor
 
-Both of these run in a terminal and need no window or graphics card, so a server for automatic builds can do it:
+Both of these run in a terminal and need no window or graphics card (except for [pictures](#pictures)), so a server for automatic builds can do it:
 
 ```powershell
 VulkanEngine.exe --test "My Game.oryn"

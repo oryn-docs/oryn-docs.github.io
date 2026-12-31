@@ -103,6 +103,7 @@
   "set_text": {"title":"Set text","is":"action","in":["do: flow","entity: entity = this object","text: text = \"\""],"out":["then: flow"],"help":"Of a part of the user interface"},
   "set_visible": {"title":"Show or hide","is":"action","in":["do: flow","entity: entity = this object","visible: bool = true"],"out":["then: flow"],"help":"A part of the user interface, with everything in it"},
   "set_bar": {"title":"Set bar or slider","is":"action","in":["do: flow","entity: entity = this object","value: number = 1.0"],"out":["then: flow"]},
+  "turn_view": {"title":"Turn the player's view","is":"action","in":["do: flow","direction: vector = [0.0,0.0,-1.0]"],"out":["then: flow"],"help":"Where the player looks from now on, as if the mouse had turned it"},
   "view_camera": {"title":"Look through camera","is":"action","in":["do: flow","camera: entity = this object","blend: number = 1.0"],"out":["then: flow"]}
  },
  "Game": {
