@@ -73,6 +73,21 @@ class Window(Script):
 
 The names are `mirror`, `opacity`, `refraction`, `clarity` and `waves`.
 
+A mirror is also drawn while a wall is in front of it. In a house, let each one work only while a player with the tag `player` is near:
+
+```python
+from oryn import Script, game
+
+class Mirror(Script):
+    near = 4.5  # metres
+
+    def start(self):
+        game.every(0.2, self.look)
+
+    def look(self):
+        self.entity.material.mirror = bool(game.tagged("player", self.entity.position, self.near))
+```
+
 ## What to know
 
 - A mirror seen in another mirror, or on the [screen of a camera](screens.md), only reflects the sky.
